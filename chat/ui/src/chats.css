@@ -110,7 +110,7 @@
 .cb-bubble.urgent { border-left: 4px solid var(--err); }
 .cb-bubble.deleted { background: none; border-style: dashed; }
 .cb-imp { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px; color: var(--warn); }
-.cb-bubble.urgent .cb-imp { color: var(--err); }
+.cb-bubble.urgent .cb-imp { color: color-mix(in srgb, var(--err) 85%, var(--fg)); }
 .cb-deleted { font-style: italic; color: var(--dim); }
 .cb-bubble .msk-md { font-size: 14px; line-height: 1.45; }
 .cb-bubble .msk-md p { margin: 0; }
