@@ -2254,5 +2254,15 @@
   "Change in {app}": "Modifier dans {app}",
   "Run in {app}": "Exécuter dans {app}",
   "Creates an item of «{subject}».": "Crée un élément de «{subject}».",
-  "Changes an item of «{subject}».": "Modifie un élément de «{subject}»."
+  "Changes an item of «{subject}».": "Modifie un élément de «{subject}».",
+  "Restricted access": "Accès restreint",
+  "People who see one app only, or one item of it, with no sidebar and no Home. The server refuses everything else, not only the menu.": "Personnes qui ne voient qu’une application, ou un seul élément de celle-ci, sans barre latérale ni accueil. Le serveur refuse tout le reste, pas seulement le menu.",
+  "Everybody sees the whole tenant": "Tout le monde voit l’ensemble de l’organisation",
+  "Limit a person or a group to one app, or to one item of an app, without the sidebar.": "Limitez une personne ou un groupe à une application, ou à un élément d’une application, sans barre latérale.",
+  "Add access": "Ajouter un accès",
+  "Person or group": "Personne ou groupe",
+  "sees only": "voit uniquement",
+  "The whole app": "Toute l’application",
+  "What they may do": "Ce qu’ils peuvent faire",
+  "Read and edit": "Lecture et modification"
 }

@@ -2254,5 +2254,15 @@
   "Change in {app}": "تعديل في {app}",
   "Run in {app}": "تشغيل في {app}",
   "Creates an item of «{subject}».": "ينشئ عنصرًا من «{subject}».",
-  "Changes an item of «{subject}».": "يعدّل عنصرًا من «{subject}»."
+  "Changes an item of «{subject}».": "يعدّل عنصرًا من «{subject}».",
+  "Restricted access": "وصول مقيّد",
+  "People who see one app only, or one item of it, with no sidebar and no Home. The server refuses everything else, not only the menu.": "أشخاص لا يرون سوى تطبيق واحد، أو عنصر واحد منه، دون شريط جانبي ودون صفحة رئيسية. يرفض الخادم كل ما عداه، وليس القائمة فقط.",
+  "Everybody sees the whole tenant": "يرى الجميع المستأجر بالكامل",
+  "Limit a person or a group to one app, or to one item of an app, without the sidebar.": "قيّد شخصًا أو مجموعة بتطبيق واحد، أو بعنصر واحد من تطبيق، دون شريط جانبي.",
+  "Add access": "إضافة وصول",
+  "Person or group": "شخص أو مجموعة",
+  "sees only": "يرى فقط",
+  "The whole app": "التطبيق بالكامل",
+  "What they may do": "ما يمكنهم فعله",
+  "Read and edit": "القراءة والتعديل"
 }
