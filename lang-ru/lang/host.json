@@ -2254,5 +2254,15 @@
   "Change in {app}": "Изменить в {app}",
   "Run in {app}": "Выполнить в {app}",
   "Creates an item of «{subject}».": "Создаёт элемент типа «{subject}».",
-  "Changes an item of «{subject}».": "Изменяет элемент типа «{subject}»."
+  "Changes an item of «{subject}».": "Изменяет элемент типа «{subject}».",
+  "Restricted access": "Ограниченный доступ",
+  "People who see one app only, or one item of it, with no sidebar and no Home. The server refuses everything else, not only the menu.": "Люди, которые видят только одно приложение или один его элемент, без боковой панели и без главной страницы. Сервер отклоняет всё остальное, а не только меню.",
+  "Everybody sees the whole tenant": "Все видят всю организацию",
+  "Limit a person or a group to one app, or to one item of an app, without the sidebar.": "Ограничьте человека или группу одним приложением или одним элементом приложения, без боковой панели.",
+  "Add access": "Добавить доступ",
+  "Person or group": "Человек или группа",
+  "sees only": "видит только",
+  "The whole app": "Всё приложение",
+  "What they may do": "Что им разрешено",
+  "Read and edit": "Чтение и редактирование"
 }

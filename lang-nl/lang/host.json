@@ -2254,5 +2254,15 @@
   "Change in {app}": "Wijzigen in {app}",
   "Run in {app}": "Uitvoeren in {app}",
   "Creates an item of «{subject}».": "Maakt een item van «{subject}» aan.",
-  "Changes an item of «{subject}».": "Wijzigt een item van «{subject}»."
+  "Changes an item of «{subject}».": "Wijzigt een item van «{subject}».",
+  "Restricted access": "Beperkte toegang",
+  "People who see one app only, or one item of it, with no sidebar and no Home. The server refuses everything else, not only the menu.": "Mensen die slechts één app zien, of één item ervan, zonder zijbalk en zonder startpagina. De server weigert al het andere, niet alleen het menu.",
+  "Everybody sees the whole tenant": "Iedereen ziet de hele organisatie",
+  "Limit a person or a group to one app, or to one item of an app, without the sidebar.": "Beperk een persoon of groep tot één app, of tot één item van een app, zonder zijbalk.",
+  "Add access": "Toegang toevoegen",
+  "Person or group": "Persoon of groep",
+  "sees only": "ziet alleen",
+  "The whole app": "De hele app",
+  "What they may do": "Wat ze mogen doen",
+  "Read and edit": "Lezen en bewerken"
 }

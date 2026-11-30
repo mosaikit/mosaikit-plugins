@@ -2254,5 +2254,15 @@
   "Change in {app}": "在 {app} 中修改",
   "Run in {app}": "在 {app} 中运行",
   "Creates an item of «{subject}».": "创建一个«{subject}»项目。",
-  "Changes an item of «{subject}».": "修改一个«{subject}»项目。"
+  "Changes an item of «{subject}».": "修改一个«{subject}»项目。",
+  "Restricted access": "受限访问",
+  "People who see one app only, or one item of it, with no sidebar and no Home. The server refuses everything else, not only the menu.": "只能看到一个应用或其中某一项的人员，没有侧边栏，也没有主页。服务器会拒绝其他所有请求，而不只是隐藏菜单。",
+  "Everybody sees the whole tenant": "所有人都能看到整个租户",
+  "Limit a person or a group to one app, or to one item of an app, without the sidebar.": "将某个人或某个组限制在一个应用，或应用中的某一项，不显示侧边栏。",
+  "Add access": "添加访问",
+  "Person or group": "人员或组",
+  "sees only": "只能看到",
+  "The whole app": "整个应用",
+  "What they may do": "允许的操作",
+  "Read and edit": "读取和编辑"
 }
