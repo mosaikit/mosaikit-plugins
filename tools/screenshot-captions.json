@@ -1,4 +1,9 @@
 {
+  "ai-assistant": {
+    "chat.webp": "AI Assistant: the chat panel answering with a tool step that read the data of the tenant",
+    "proposal.webp": "AI Assistant: a proposed note awaiting Review and run",
+    "tokens.webp": "AI Assistant: a personal access token for an outside AI client, with the address of the MCP server and the Claude Desktop settings"
+  },
   "announcements": {
     "board.webp": "Announcements: the board with urgent, important and information notices",
     "notice.webp": "Announcements: the people who confirmed they read a notice"
@@ -99,9 +104,5 @@
   "whiteboard": {
     "board.webp": "Whiteboard: a retrospective with sticky notes and headings",
     "list.webp": "Whiteboard: the list of whiteboards as cards with a small picture of each"
-  },
-  "ai-assistant": {
-    "chat.webp": "The assistant in the side panel: a tool used, and a proposed note waiting to be reviewed",
-    "tokens.webp": "A personal access token for an outside AI client, with the address of the MCP server and the Claude Desktop settings"
   }
 }
