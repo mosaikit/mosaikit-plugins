@@ -100,7 +100,7 @@ def share(w, row, level='read', who='Everyone'):
     gid = [g['id'] for g in w.api('get', '/manage/groups') if g['name'] == who][0]
     w.api('put', f"/resources/{row['id']}/grants", {'principal_type': 'group', 'principal_id': gid, 'level': level})
 def uid(w, u): return [m['user_id'] for m in w.api('get', '/manage/members') if m['username'] == u][0]
-def fl(pg): return pg.frame_locator('iframe').first
+def fl(pg): return pg.frame_locator('iframe:not(#msk-assistant-panel iframe)').first
 
 
 PEOPLE = [('maya', 'Maya Chen'), ('luca', 'Luca Moretti'), ('priya', 'Priya Nair'), ('tom', 'Tom Becker'), ('sofia', 'Sofia Alvarez'), ('omar', 'Omar Haddad')]
@@ -276,7 +276,16 @@ def calendar(W):
         call(W[u], 'calendar', 'events.rsvp', {'id': rows['Quarterly all-hands']['id'], 'answer': a})
     for u, a in [('maya', 'yes'), ('luca', 'maybe'), ('priya', 'yes')]:
         call(W[u], 'calendar', 'events.rsvp', {'id': rows['Design review']['id'], 'answer': a})
-    pg = goto(w, 'calendar'); shot(pg, 'calendar', 'month')
+    calendar_shots(W)
+
+
+def calendar_shots(W):
+    w = W['user']
+    pg = goto(w, 'calendar')
+    # the events lie ahead of today: late in the month they are in the next one
+    if (TODAY + datetime.timedelta(days=10)).month != TODAY.month:
+        fl(pg).get_by_role('button', name=re.compile('Next|›|203a', re.I)).click(); pg.wait_for_timeout(1500)
+    shot(pg, 'calendar', 'month')
     fl(pg).get_by_text('Quarterly all-hands').first.click(); pg.wait_for_timeout(1500); shot(pg, 'calendar', 'invitation')
 
 
@@ -411,10 +420,42 @@ def chat(W):
     call(w, 'chat', 'chats.settings', {'chat': design, 'muted': True})
     # a fresh page: the realtime streams of the pages seen before would use up the connections of the browser to the server
     if w.page: w.page.close(); w.page = None
+    pg = w.ctx.new_page(); w.page = pg
+    # a browser keeps six connections per address: the streams of the host and of each chat would leave none for the
+    # messages, so the two streams of the host (notifications, presence) are not opened for this picture
+    pg.route(re.compile(r'/(me/stream|presence/stream)'), lambda r: r.abort())
     pg = goto(w, 'chat', wait=2500)
     f = fl(pg)
     f.get_by_text('Maya Chen').first.click(); pg.wait_for_timeout(4000); shot(pg, 'chat', 'direct')
     f.get_by_text('Launch plan').first.click(); pg.wait_for_timeout(4000); shot(pg, 'chat', 'channel')
+
+
+def ai_assistant(W):
+    """AI Assistant: the Administrator sets the test provider (no model) once; the panel answers `tool:<name> <json>` by calling that tool."""
+    w = W['user']
+    admin = w.ctx.request.post(B + '/api/auth/admin/login', data={'username': 'admin', 'password': os.environ.get('SHOTS_ADMIN_PASSWORD', 'Shots-admin-2026')})
+    if not admin.ok: raise RuntimeError('admin login ' + str(admin.status) + ' ' + admin.text()[:200])
+    csrf = admin.json().get('csrf') or admin.json().get('user', {}).get('csrf')
+    r = w.ctx.request.put(B + '/api/admin/assistant', data={'provider': 'fake', 'model': 'test', 'api_key': 'x', 'enabled': True, 'allow_byok': False}, headers={'x-csrf-token': csrf})
+    if not r.ok: raise RuntimeError('assistant settings ' + str(r.status) + ' ' + r.text()[:200])
+    # the administrator session is replaced by the manager again
+    w.ctx.request.post(B + '/api/auth/logout', headers={'x-csrf-token': csrf})
+    j = w.ctx.request.post(B + '/api/auth/login', data={'tenant': T, 'username': 'user', 'password': PW}).json()
+    w.csrf = j.get('csrf') or j['user'].get('csrf')
+    if w.page: w.page.close(); w.page = None
+    pg = w.ctx.new_page(); w.page = pg
+    pg.goto(f'{B}/#/t/{T}'); pg.wait_for_timeout(2500)
+    pg.get_by_test_id('assistant-button').click(); pg.wait_for_timeout(1500)
+    f = pg.frame_locator('#msk-assistant-panel iframe.plugin-frame')
+    def say(text):
+        box = f.get_by_test_id('assistant-input'); box.fill(text); box.press('Enter'); pg.wait_for_timeout(2500)
+    say('tool:kernel__whoami {}')
+    shot(pg, 'ai-assistant', 'chat')
+    f.get_by_test_id('assistant-new').click(); pg.wait_for_timeout(800)
+    say('tool:notes__create_note {"title":"Launch plan: next steps","body":"Review the home page mockups on Monday, then confirm the launch date with the client."}')
+    shot(pg, 'ai-assistant', 'proposal')
+    f.get_by_role('button', name='Tokens and settings').click(); pg.wait_for_timeout(1500)
+    shot(pg, 'ai-assistant', 'tokens')
 
 
 def dashboard(W):
@@ -620,6 +661,9 @@ def layouts(W):
         pg = w.page if getattr(w, 'page', None) else w.ctx.new_page(); w.page = pg
         pg.goto(f'{B}/#/t/{T}/p/com.mosaikit.dashboard'); pg.reload(); pg.wait_for_timeout(4000); shot(pg, lid, 'layout')
         goto(w, 'notes', wait=2500); pg = w.page; pg.reload(); pg.wait_for_timeout(2500); shot(pg, lid, 'layout-page')
+        if lid == 'layout-studio':
+            pg.emulate_media(color_scheme='dark'); pg.goto(f'{B}/#/t/{T}/p/com.mosaikit.dashboard'); pg.reload(); pg.wait_for_timeout(4000); shot(pg, lid, 'layout-dark')
+            pg.emulate_media(color_scheme='light')
     w.api('put', '/manage/config', {'values': {'layout': 'teams'}, 'customizable': {}})
 
 
@@ -628,13 +672,14 @@ def layouts(W):
 # The steps in the order they run (later ones read the data of the earlier ones: the dashboard shows what the other
 # apps hold, the layouts show the dashboard and the notes, the review is made on a note).
 ORDER = ['notes', 'notes2', 'note_review', 'announcements', 'bookmarks', 'snippets', 'tasks', 'contacts', 'approvals', 'calendar', 'forms', 'polls',
-         'surveys', 'projects', 'chat', 'meet', 'files', 'static_site', 'whiteboard', 'maps', 'dashboard', 'layouts']
+         'surveys', 'projects', 'chat', 'meet', 'files', 'static_site', 'whiteboard', 'maps', 'dashboard', 'layouts', 'ai_assistant']
 # the plugin folders each step writes
 PLUGINS = {'notes': ['notes'], 'notes2': ['notes'], 'note_review': ['note-review'], 'static_site': ['static-site'],
-           'layouts': ['layout-project', 'layout-studio', 'layout-suite', 'layout-tabs', 'layout-workspace']}
+           'ai_assistant': ['ai-assistant'], 'layouts': ['layout-project', 'layout-studio', 'layout-suite', 'layout-tabs', 'layout-workspace']}
 
 # What the pictures show (alt text of the cards of the site). Keys: plugin folder, file stem.
 CAPTIONS = {
+    'ai-assistant': {'chat': 'AI Assistant: the chat panel answering with a tool step that read the data of the tenant', 'proposal': 'AI Assistant: a proposed note awaiting Review and run', 'tokens': 'AI Assistant: a personal access token for an outside AI client, with the address of the MCP server and the Claude Desktop settings'},
     'announcements': {'board': 'Announcements: the board with urgent, important and information notices', 'notice': 'Announcements: the people who confirmed they read a notice'},
     'approvals': {'requests': 'Approvals: the list of requests with their state and approvers', 'decision': 'Approvals: one request, the approvers and what each decided'},
     'bookmarks': {'list': 'Bookmarks: cards with search, tags and favourites', 'edit': 'Bookmarks: the form of a bookmark with its address, note and tags'},
@@ -693,7 +738,7 @@ def write(dry):
         text = manifest.read_text(encoding='utf-8')
         text = re.sub(r'(?m)^screenshots = \[.*\]$', 'screenshots = [' + ', '.join(f'"{s}.webp"' for s in stems) + ']', text, count=1)
         manifest.write_text(text, encoding='utf-8')
-        for old in list(folder.glob('*.svg')) + [f for f in folder.glob('*.webp') if f.stem not in stems]:
+        for old in list(folder.glob('*.svg')) + [f for f in folder.glob('*.webp') if f.stem not in stems and f.stem != 'icon']:
             old.unlink()
         caps[plugin] = {f'{s}.webp': CAPTIONS[plugin][s] for s in stems}
     if not dry:
