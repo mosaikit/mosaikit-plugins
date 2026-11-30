@@ -8,7 +8,7 @@ description = "An assistant you chat with to analyse your data, read the KPIs, c
 author = "Mosaikit"
 license = "Apache-2.0"
 details = "Ask in plain words: what is going on in my tenant, which tasks are late, create a note with these minutes. The assistant uses the tools the apps offer and always acts with your own rights: it sees what you see and can do what you can do, nothing more. Anything that changes data is only proposed; you review it and the platform asks you to confirm before it runs.\n\nYour chats are saved as items, private to you: reopen a chat, rename it or delete it. The assistant is also available from the top bar as a side panel, on any page.\n\nThe same tools are offered to outside AI clients (for example Claude Desktop) through an MCP server. In Tokens you make a personal access token, read-only unless you turn writes on, and copy the connection settings.\n\nThe Administrator sets the language model (Anthropic, OpenAI or an OpenAI-compatible server such as Ollama) in System › AI assistant; when allowed, a Tenant Manager can bring a key of their own for the tenant."
-screenshots = ["chat.webp", "tokens.webp"]
+screenshots = ["chat.webp", "proposal.webp", "tokens.webp"]
 homepage = "https://example.org/mosaikit/plugins/ai-assistant"
 
 [requires]
