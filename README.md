@@ -104,3 +104,7 @@ name = "Español"     # the name of the language in that language: what the menu
 
 Installed and on, the language is offered in every language menu; off or uninstalled, it goes away.
 `com.mosaikit.lang-es` is a starter set to copy from.
+
+## Licence
+
+MIT, copyright (c) 2026 Massimo Antonini. See [LICENSE](LICENSE).
