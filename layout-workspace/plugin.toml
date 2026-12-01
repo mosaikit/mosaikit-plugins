@@ -1,6 +1,6 @@
 id = "com.mosaikit.layout-workspace"
 name = "Workspace"
-version = "1.0.1"
+version = "1.0.2"
 kind = "layout"
 description = "Top bar with a wide search, a drawer that opens and closes"
 author = "Mosaikit"
