@@ -1,6 +1,6 @@
 id = "com.mosaikit.layout-project"
 name = "Project"
-version = "1.0.1"
+version = "1.0.2"
 kind = "layout"
 description = "Global navigation at the left, the sidebar of the area next to it"
 author = "Mosaikit"
