@@ -523,8 +523,10 @@ def files(W):
     up(w, 'Homepage-mockup.png', banner('Homepage mockup', 'Version 3, with the new hero', (14, 116, 144), (45, 190, 170)), bid)
     up(w, 'Team-offsite.png', banner('Team offsite', 'Lake house, September', (190, 80, 60), (245, 170, 80)))
     up(w, 'Q2-report.pdf', pdf(['Northwind Studio: Q2 report', 'Revenue grew 8%.']), rid)
-    pg = goto(w, 'files', wait=2500); shot(pg, 'files', 'files')
-    fl(pg).get_by_text('Team-offsite.png').first.click(); pg.wait_for_timeout(2500); shot(pg, 'files', 'preview')
+    pg = goto(w, 'files', wait=2500)
+    item = fl(pg).get_by_text('Team-offsite.png').first
+    item.wait_for(state='visible', timeout=15000); pg.wait_for_timeout(800); shot(pg, 'files', 'files')
+    item.click(); pg.wait_for_timeout(2500); shot(pg, 'files', 'preview')
 
 def note_review(W):
     w = W['user']

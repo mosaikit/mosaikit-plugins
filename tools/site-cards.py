@@ -22,7 +22,7 @@ GROUPS = [
     ('Applications', None, ['files', 'notes', 'tasks', 'contacts', 'chat', 'meet', 'announcements', 'bookmarks', 'snippets', 'polls', 'surveys', 'approvals', 'dashboard', 'forms', 'projects', 'calendar', 'whiteboard', 'maps', 'static-site', 'ai-assistant']),
     ('Extensions', 'Small additions to an application.', ['note-review']),
     ('Layouts', 'How the interface is arranged: pick one per tenant.', ['layout-project', 'layout-studio', 'layout-suite', 'layout-tabs', 'layout-workspace']),
-    ('Languages', 'The interface in your language, with right-to-left support for Arabic. The Administrator installs the language and each person chooses it.',
+    ('Languages', 'The interface is in English and Italian natively, in the shell, the sign-in page and every official app, with no plugin to install. Any other language is a plugin, with right-to-left support for Arabic. The Administrator installs the language and each person chooses it.',
      ['lang-es', 'lang-pt', 'lang-fr', 'lang-nl', 'lang-ar', 'lang-zh', 'lang-ru']),
 ]
 LANG_NAMES = {'es': 'Spanish', 'pt': 'Portuguese', 'fr': 'French', 'nl': 'Dutch', 'ar': 'Arabic', 'zh': 'Chinese', 'ru': 'Russian'}
