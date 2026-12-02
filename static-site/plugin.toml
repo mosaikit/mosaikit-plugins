@@ -1,6 +1,6 @@
 id = "com.mosaikit.static-site"
 name = "Sites"
-version = "0.12.0"
+version = "0.13.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "grid"
@@ -37,6 +37,8 @@ fields = [
   { key = "thumbnail", label = "Thumbnail", kind = "text", hidden = true },
   # small picture (data: address) shown in the top bar, with the name, while the site is open
   { key = "logo", label = "Logo", kind = "text", hidden = true },
+  # background colour behind the logo on the cards and in the list (#rrggbb, empty = none)
+  { key = "logo_bg", label = "Logo background", kind = "text", hidden = true },
 ]
 
 [ui]
@@ -58,7 +60,7 @@ label = "Siti"
 
 [i18n.it.resources.sites]
 label = "Sito"
-fields = { name = "Nome", description = "Descrizione", zip_name = "Zip caricato", entry = "Pagina iniziale", files = "File", size = "Dimensione (byte)", url = "Indirizzo web", framable = "Incorporabile", thumbnail = "Miniatura", logo = "Logo" }
+fields = { name = "Nome", description = "Descrizione", zip_name = "Zip caricato", entry = "Pagina iniziale", files = "File", size = "Dimensione (byte)", url = "Indirizzo web", framable = "Incorporabile", thumbnail = "Miniatura", logo = "Logo", logo_bg = "Sfondo del logo" }
 
 [i18n.it.kpi.kpi_sites]
 label = "Siti pubblicati"

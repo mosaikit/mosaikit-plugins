@@ -55,6 +55,12 @@ const logoOf = (r: Row) => {
   const v = valOf(r, 'logo')
   return IMG.test(v) ? v : ''
 }
+/** The background colour of the logo (#rrggbb), or ''. */
+const HEX = /^#[0-9a-fA-F]{6}$/
+const logoBgOf = (r: Row) => {
+  const v = valOf(r, 'logo_bg')
+  return HEX.test(v) ? v : ''
+}
 /** A colour for a name: the same name always gets the same hue. */
 const hueOf = (name: string) => [...name].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 360, 7)
 const hostOf = (u: string) => {
@@ -175,6 +181,8 @@ function mount(msk: Msk) {
     thumb: undefined as string | null | undefined,
     // logo of the form, same convention
     logo: undefined as string | null | undefined,
+    // background of the logo: undefined = as it is, null = removed, #rrggbb = new
+    logoBg: undefined as string | null | undefined,
   }
 
   // ---------- DOM ----------
@@ -244,11 +252,14 @@ function mount(msk: Msk) {
   const inLogo = h('input', { id: 'msks-logo', type: 'file', accept: 'image/png,image/jpeg,image/webp,image/gif' })
   const logoPrev = h('img', { class: 'logoprev', alt: '' })
   const btnLogoClear = h('button', { type: 'button', class: 'msk-btn ghost mini' }, t('Remove'))
+  const inLogoBg = h('input', { id: 'msks-logobg', type: 'color', value: '#ffffff', class: 'logobg' })
+  const btnLogoBgClear = h('button', { type: 'button', class: 'msk-btn ghost mini' }, t('No background'))
   const logoRow = h(
     'div',
     { class: 'frow' },
     h('label', { for: 'msks-logo' }, t('Logo')),
     h('div', { class: 'thumbline' }, logoPrev, inLogo, btnLogoClear),
+    h('div', { class: 'thumbline' }, h('label', { for: 'msks-logobg' }, t('Logo background')), inLogoBg, btnLogoBgClear),
     h('div', { class: 'hint' }, t('Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.')),
   )
   const zipHint = h('div', { class: 'hint' })
@@ -369,7 +380,10 @@ function mount(msk: Msk) {
   /** The logo of a site, or its first letter on a colour of the name. */
   function logoEl(r: Row, cls: string) {
     const src = logoOf(r)
-    if (src) return h('img', { class: cls + ' logoimg', src, alt: '' })
+    if (src) {
+      const bg = logoBgOf(r)
+      return h('img', { class: cls + ' logoimg', src, alt: '', ...(bg ? { style: `--logobg: ${bg}` } : {}) })
+    }
     const name = valOf(r, 'name')
     return h('span', { class: cls, 'aria-hidden': 'true', style: `--hue: ${hueOf(name)}` }, (name.trim()[0] ?? '·').toUpperCase())
   }
@@ -522,6 +536,11 @@ function mount(msk: Msk) {
     }
   }
 
+  function showLogoBg(bg: string) {
+    if (bg) inLogoBg.value = bg
+    logoPrev.style.background = bg
+    btnLogoBgClear.hidden = !bg
+  }
   function showLogo(src: string) {
     logoPrev.hidden = !src
     if (src) logoPrev.src = src
@@ -643,6 +662,8 @@ function mount(msk: Msk) {
     state.logo = undefined
     inLogo.value = ''
     showLogo(row ? valOf(row, 'logo') : '')
+    state.logoBg = undefined
+    showLogoBg(row ? logoBgOf(row) : '')
     const current = !!row && hasSite(row) && !legacy
     zipReq.hidden = current
     if (current) {
@@ -747,6 +768,7 @@ function mount(msk: Msk) {
         const pic: Record<string, string> = {
           ...(state.thumb === undefined ? {} : { thumbnail: state.thumb ?? '' }),
           ...(state.logo === undefined ? {} : { logo: state.logo ?? '' }),
+          ...(state.logoBg === undefined ? {} : { logo_bg: state.logoBg ?? '' }),
         }
         await crud.update(row!.id, { name, description, ...pic })
         setBusy(false)
@@ -765,6 +787,7 @@ function mount(msk: Msk) {
       const pic: Record<string, string> = {
           ...(state.thumb === undefined ? {} : { thumbnail: state.thumb ?? '' }),
           ...(state.logo === undefined ? {} : { logo: state.logo ?? '' }),
+          ...(state.logoBg === undefined ? {} : { logo_bg: state.logoBg ?? '' }),
         }
 
       if (!row) {
@@ -874,6 +897,14 @@ function mount(msk: Msk) {
         msg(t('the logo must be an image (png, jpeg, webp or gif)'), 'form', true)
       },
     )
+  })
+  inLogoBg.addEventListener('input', () => {
+    state.logoBg = inLogoBg.value
+    showLogoBg(inLogoBg.value)
+  })
+  btnLogoBgClear.addEventListener('click', () => {
+    state.logoBg = null
+    showLogoBg('')
   })
   btnLogoClear.addEventListener('click', () => {
     state.logo = null
