@@ -94,6 +94,8 @@
   "Share": "Partager",
   "Delete": "Supprimer",
   "Logo": "Logo",
+  "Logo background": "Arrière-plan du logo",
+  "No background": "Sans arrière-plan",
   "Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.": "Facultatif. Affiché dans la barre du haut, avec le nom, tant que le site est ouvert. Sans logo, un logo par défaut est utilisé.",
   "the logo must be an image (png, jpeg, webp or gif)": "le logo doit être une image (png, jpeg, webp ou gif)"
 }

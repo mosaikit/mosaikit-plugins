@@ -94,6 +94,8 @@
   "Share": "مشاركة",
   "Delete": "حذف",
   "Logo": "الشعار",
+  "Logo background": "خلفية الشعار",
+  "No background": "بدون خلفية",
   "Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.": "اختياري. يظهر في الشريط العلوي مع الاسم أثناء فتح الموقع. بدونه يُستخدم شعار افتراضي.",
   "the logo must be an image (png, jpeg, webp or gif)": "يجب أن يكون الشعار صورة (png أو jpeg أو webp أو gif)"
 }

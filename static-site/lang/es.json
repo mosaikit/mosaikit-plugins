@@ -94,6 +94,8 @@
   "Share": "Compartir",
   "Delete": "Eliminar",
   "Logo": "Logotipo",
+  "Logo background": "Fondo del logotipo",
+  "No background": "Sin fondo",
   "Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.": "Opcional. Se muestra en la barra superior, con el nombre, mientras el sitio está abierto. Sin él, se usa un logotipo predeterminado.",
   "the logo must be an image (png, jpeg, webp or gif)": "el logotipo debe ser una imagen (png, jpeg, webp o gif)"
 }

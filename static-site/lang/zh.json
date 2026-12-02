@@ -94,6 +94,8 @@
   "Share": "共享",
   "Delete": "删除",
   "Logo": "徽标",
+  "Logo background": "徽标背景",
+  "No background": "无背景",
   "Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.": "可选。站点打开时与名称一起显示在顶栏。未设置时使用默认徽标。",
   "the logo must be an image (png, jpeg, webp or gif)": "徽标必须是图片（png、jpeg、webp 或 gif）"
 }

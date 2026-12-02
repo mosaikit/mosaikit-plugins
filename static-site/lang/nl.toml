@@ -5,7 +5,7 @@ details = "Publiceer een statische site vanuit een zip-archief.\n\nElke site kan
 
 [resources.sites]
 label = "Sites"
-fields = { name = "Naam", description = "Beschrijving", zip_name = "Geüploade zip", entry = "Startpagina", files = "Bestanden", size = "Grootte (bytes)", url = "Webadres", framable = "Insluitbaar", thumbnail = "Miniatuur", logo = "Logo" }
+fields = { name = "Naam", description = "Beschrijving", zip_name = "Geüploade zip", entry = "Startpagina", files = "Bestanden", size = "Grootte (bytes)", url = "Webadres", framable = "Insluitbaar", thumbnail = "Miniatuur", logo = "Logo", logo_bg = "Achtergrond van het logo" }
 
 [kpi.kpi_sites]
 label = "Gepubliceerde sites"

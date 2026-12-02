@@ -5,7 +5,7 @@ details = "从 zip 压缩包发布静态网站。\n\n每个站点都可以共享
 
 [resources.sites]
 label = "站点"
-fields = { name = "名称", description = "描述", zip_name = "已上传的 zip", entry = "起始页", files = "文件", size = "大小（字节）", url = "网址", framable = "可嵌入", thumbnail = "缩略图", logo = "徽标" }
+fields = { name = "名称", description = "描述", zip_name = "已上传的 zip", entry = "起始页", files = "文件", size = "大小（字节）", url = "网址", framable = "可嵌入", thumbnail = "缩略图", logo = "徽标", logo_bg = "徽标背景" }
 
 [kpi.kpi_sites]
 label = "已发布的站点"
