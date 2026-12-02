@@ -5,7 +5,7 @@ details = "Опубликуйте статический сайт из zip-ар�
 
 [resources.sites]
 label = "Сайты"
-fields = { name = "Название", description = "Описание", zip_name = "Загруженный zip", entry = "Начальная страница", files = "Файлы", size = "Размер (байты)", url = "Веб-адрес", framable = "Можно встраивать", thumbnail = "Миниатюра", logo = "Логотип" }
+fields = { name = "Название", description = "Описание", zip_name = "Загруженный zip", entry = "Начальная страница", files = "Файлы", size = "Размер (байты)", url = "Веб-адрес", framable = "Можно встраивать", thumbnail = "Миниатюра", logo = "Логотип", logo_bg = "Фон логотипа" }
 
 [kpi.kpi_sites]
 label = "Опубликованные сайты"

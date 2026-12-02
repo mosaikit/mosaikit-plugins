@@ -5,7 +5,7 @@ details = "Publique um site estático a partir de um arquivo zip.\n\nCada site p
 
 [resources.sites]
 label = "Sites"
-fields = { name = "Nome", description = "Descrição", zip_name = "Zip enviado", entry = "Página inicial", files = "Arquivos", size = "Tamanho (bytes)", url = "Endereço web", framable = "Incorporável", thumbnail = "Miniatura", logo = "Logótipo" }
+fields = { name = "Nome", description = "Descrição", zip_name = "Zip enviado", entry = "Página inicial", files = "Arquivos", size = "Tamanho (bytes)", url = "Endereço web", framable = "Incorporável", thumbnail = "Miniatura", logo = "Logótipo", logo_bg = "Fundo do logótipo" }
 
 [kpi.kpi_sites]
 label = "Sites publicados"

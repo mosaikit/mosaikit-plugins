@@ -5,7 +5,7 @@ details = "انشر موقعًا ثابتًا من أرشيف zip.\n\nيمكن �
 
 [resources.sites]
 label = "المواقع"
-fields = { name = "الاسم", description = "الوصف", zip_name = "ملف zip المرفوع", entry = "الصفحة الأولى", files = "الملفات", size = "الحجم (بايت)", url = "عنوان الويب", framable = "قابل للتضمين", thumbnail = "صورة مصغّرة", logo = "الشعار" }
+fields = { name = "الاسم", description = "الوصف", zip_name = "ملف zip المرفوع", entry = "الصفحة الأولى", files = "الملفات", size = "الحجم (بايت)", url = "عنوان الويب", framable = "قابل للتضمين", thumbnail = "صورة مصغّرة", logo = "الشعار", logo_bg = "خلفية الشعار" }
 
 [kpi.kpi_sites]
 label = "المواقع المنشورة"

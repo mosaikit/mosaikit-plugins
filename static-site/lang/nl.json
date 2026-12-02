@@ -94,6 +94,8 @@
   "Share": "Delen",
   "Delete": "Verwijderen",
   "Logo": "Logo",
+  "Logo background": "Achtergrond van het logo",
+  "No background": "Geen achtergrond",
   "Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.": "Optioneel. Wordt in de bovenbalk getoond, met de naam, zolang de site open is. Zonder logo wordt een standaardlogo gebruikt.",
   "the logo must be an image (png, jpeg, webp or gif)": "het logo moet een afbeelding zijn (png, jpeg, webp of gif)"
 }
