@@ -83,6 +83,8 @@ export const IT: Record<string, string> = {
   'View': 'Vista',
   'Thumbnail': 'Miniatura',
   'Logo': 'Logo',
+  'Logo background': 'Sfondo del logo',
+  'No background': 'Nessuno sfondo',
   'Optional. Shown in the top bar, with the name, while the site is open. Without one, a default logo is shown.': 'Facoltativo. Compare nella barra in alto, con il nome, mentre il sito è aperto. Senza, viene usato un logo predefinito.',
   'the logo must be an image (png, jpeg, webp or gif)': 'il logo deve essere un’immagine (png, jpeg, webp o gif)',
   'Remove': 'Rimuovi',

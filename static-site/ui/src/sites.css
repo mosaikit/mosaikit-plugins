@@ -126,6 +126,8 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 
 .logoprev { width: 2.5rem; height: 2.5rem; object-fit: contain; border-radius: 0.375rem; border: 1px solid var(--msk-border, rgba(128, 138, 158, .4)); background: rgba(128, 138, 158, .12); }
 .logoprev[hidden] { display: none; }
+.logobg { width: 2.5rem; height: 2rem; padding: 0; border: 1px solid var(--msk-border, rgba(128, 138, 158, .4)); border-radius: 0.375rem; background: none; cursor: pointer; }
+.thumbline label { font-size: 0.8125rem; opacity: .8; }
 
 /* ---- cards: the card with a light that follows the pointer; the list is compact rows ---- */
 :is(.msks, .msks-modal) .cards { grid-template-columns: repeat(auto-fill, 284px); gap: 20px; }
@@ -141,6 +143,8 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 :is(.msks, .msks-modal) .card.spot .cardpic::after { display: none; }
 :is(.msks, .msks-modal) .spothead { display: flex; align-items: center; gap: 10px; min-width: 0; }
 :is(.msks, .msks-modal) .spotlogo { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; color: #fff; object-fit: cover; background: linear-gradient(135deg, hsl(var(--hue) 70% 52%), hsl(calc(var(--hue) + 45) 75% 42%)); }
+:is(.msks, .msks-modal) .logoimg { width: auto; max-width: 120px; object-fit: contain; box-sizing: border-box; padding: 3px; background: var(--logobg, transparent); }
+:is(.msks, .msks-modal) .rowlogo.logoimg { max-width: 140px; padding: 4px; }
 :is(.msks, .msks-modal) .card.spot .cardname { font-size: 16px; font-weight: 700; }
 :is(.msks, .msks-modal) .card.spot .cardbody { flex: none; }
 :is(.msks, .msks-modal) .card.spot .cardowner { max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 1px solid var(--acc-line); background: var(--acc-soft); }
