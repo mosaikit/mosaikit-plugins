@@ -2266,5 +2266,13 @@
   "What they may do": "Qué puede hacer",
   "Read and edit": "Lectura y edición",
   "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Vacío: el claim de los grupos. Los puntos entran en objetos anidados, como en resource_access.my-client.roles.",
-  "Roles": "Roles"
+  "Roles": "Roles",
+  "Tenant {name} created": "Organización {name} creada",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "La organización no tiene cuentas locales. Indica quién se convierte en Gestor en el primer acceso: después los Gestores asignan los roles.",
+  "Usernames of the first Tenant Managers": "Nombres de usuario de los primeros Gestores",
+  "As the provider says them (username claim), separated by commas.": "Como los indica el proveedor (claim del nombre de usuario), separados por comas.",
+  "Groups of the first Tenant Managers": "Grupos de los primeros Gestores",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "Quien pertenezca a uno de estos grupos del proveedor. Separados por comas.",
+  "Claim of the roles": "Claim de los roles",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "La comprobación de la configuración y los claims del token están en la pestaña Acceso de la organización."
 }
