@@ -2283,5 +2283,21 @@
   "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "拥有管理员值的人是管理员。若有「用户」行，只有拥有其中某个值的人才能登录；若没有，其余所有人都以用户身份登录。",
   "Add at least one value that makes a Tenant Manager": "至少添加一个赋予管理员角色的值",
   "Claim of the groups": "群组的 claim",
-  "Dots walk into nested objects, as in resource_access.my-client.groups.": "用点号可进入嵌套对象，例如 resource_access.my-client.groups。"
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "用点号可进入嵌套对象，例如 resource_access.my-client.groups。",
+  "Test the sign-in": "测试登录",
+  "Sign in with the provider in a new window to see the ID token it sends. Nobody is signed in and nothing is saved.": "在新窗口中通过提供商登录，以查看它发送的 ID token。不会有人登录，也不会保存任何内容。",
+  "Save the configuration first: the test uses the saved one.": "请先保存配置：测试使用已保存的配置。",
+  "Waiting for the sign-in in the other window…": "正在等待另一个窗口中的登录…",
+  "ID token of the test": "测试的 ID token",
+  "The claims as the provider sent them, and what Mosaikit would do with them.": "提供商发送的 claims，以及 Mosaikit 会如何处理它们。",
+  "Username it would get": "将获得的用户名",
+  "Role it would get": "将获得的角色",
+  "Refused: no allowed value": "已拒绝：没有允许的值",
+  "Roles are managed in Mosaikit": "角色由 Mosaikit 管理",
+  "Values found in the claim {claim}": "在 claim {claim} 中找到的值",
+  "Groups of the token (claim {claim})": "令牌的群组（claim {claim}）",
+  "Groups it would mirror in the tenant": "将在组织中镜像的群组",
+  "Copy the claims": "复制 claims",
+  "The window was blocked: allow pop-ups for this site.": "窗口被拦截：请允许此网站的弹出窗口。",
+  "The test did not finish.": "测试未完成。"
 }

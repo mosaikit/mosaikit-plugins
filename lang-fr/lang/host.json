@@ -2283,5 +2283,21 @@
   "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "Avec une valeur de Gestionnaire, la personne est Gestionnaire. S'il y a des lignes Utilisateur, seules les personnes ayant l'une de ces valeurs peuvent se connecter ; sans ligne, tous les autres se connectent comme Utilisateurs.",
   "Add at least one value that makes a Tenant Manager": "Ajoutez au moins une valeur qui donne le rôle de Gestionnaire",
   "Claim of the groups": "Claim des groupes",
-  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Les points entrent dans les objets imbriqués, comme dans resource_access.my-client.groups."
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Les points entrent dans les objets imbriqués, comme dans resource_access.my-client.groups.",
+  "Test the sign-in": "Tester la connexion",
+  "Sign in with the provider in a new window to see the ID token it sends. Nobody is signed in and nothing is saved.": "Connectez-vous avec le fournisseur dans une nouvelle fenêtre pour voir l'ID token qu'il envoie. Personne n'est connecté et rien n'est enregistré.",
+  "Save the configuration first: the test uses the saved one.": "Enregistrez d'abord la configuration : le test utilise celle qui est enregistrée.",
+  "Waiting for the sign-in in the other window…": "En attente de la connexion dans l'autre fenêtre…",
+  "ID token of the test": "ID token du test",
+  "The claims as the provider sent them, and what Mosaikit would do with them.": "Les claims tels que le fournisseur les a envoyés, et ce que Mosaikit en ferait.",
+  "Username it would get": "Nom d'utilisateur qu'elle aurait",
+  "Role it would get": "Rôle qu'elle aurait",
+  "Refused: no allowed value": "Refusé : aucune valeur admise",
+  "Roles are managed in Mosaikit": "Les rôles sont gérés dans Mosaikit",
+  "Values found in the claim {claim}": "Valeurs trouvées dans le claim {claim}",
+  "Groups of the token (claim {claim})": "Groupes du jeton (claim {claim})",
+  "Groups it would mirror in the tenant": "Groupes qu'il refléterait dans l'organisation",
+  "Copy the claims": "Copier les claims",
+  "The window was blocked: allow pop-ups for this site.": "La fenêtre a été bloquée : autorisez les fenêtres contextuelles pour ce site.",
+  "The test did not finish.": "Le test ne s'est pas terminé."
 }
