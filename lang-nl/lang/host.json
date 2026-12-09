@@ -2266,5 +2266,13 @@
   "What they may do": "Wat ze mogen doen",
   "Read and edit": "Lezen en bewerken",
   "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Leeg: de claim van de groepen. Punten gaan in geneste objecten, zoals in resource_access.my-client.roles.",
-  "Roles": "Rollen"
+  "Roles": "Rollen",
+  "Tenant {name} created": "Organisatie {name} aangemaakt",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "De organisatie heeft geen lokale accounts. Geef aan wie bij de eerste aanmelding Beheerder wordt: daarna kennen de Beheerders de rollen toe.",
+  "Usernames of the first Tenant Managers": "Gebruikersnamen van de eerste Beheerders",
+  "As the provider says them (username claim), separated by commas.": "Zoals de provider ze opgeeft (claim van de gebruikersnaam), gescheiden door komma's.",
+  "Groups of the first Tenant Managers": "Groepen van de eerste Beheerders",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "Wie lid is van een van deze groepen van de provider. Gescheiden door komma's.",
+  "Claim of the roles": "Claim van de rollen",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "De controle van de configuratie en de claims van het token staan op het tabblad Aanmelden van de organisatie."
 }

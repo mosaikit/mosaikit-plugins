@@ -2266,5 +2266,13 @@
   "What they may do": "ما يمكنهم فعله",
   "Read and edit": "القراءة والتعديل",
   "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "فارغ: مطالبة المجموعات. تدخل النقاط في الكائنات المتداخلة، كما في resource_access.my-client.roles.",
-  "Roles": "الأدوار"
+  "Roles": "الأدوار",
+  "Tenant {name} created": "تم إنشاء المؤسسة {name}",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "ليس للمؤسسة حسابات محلية. حدد من يصبح مديرًا عند أول تسجيل دخول: بعد ذلك يمنح المديرون الأدوار.",
+  "Usernames of the first Tenant Managers": "أسماء مستخدمي المديرين الأوائل",
+  "As the provider says them (username claim), separated by commas.": "كما يذكرها المزوّد (claim اسم المستخدم)، مفصولة بفواصل.",
+  "Groups of the first Tenant Managers": "مجموعات المديرين الأوائل",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "كل من ينتمي إلى إحدى هذه المجموعات لدى المزوّد. مفصولة بفواصل.",
+  "Claim of the roles": "claim الأدوار",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "فحص الإعدادات وclaims الرمز موجودان في تبويب تسجيل الدخول الخاص بالمؤسسة."
 }

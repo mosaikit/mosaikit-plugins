@@ -2266,5 +2266,13 @@
   "What they may do": "Ce qu’ils peuvent faire",
   "Read and edit": "Lecture et modification",
   "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Vide : le claim des groupes. Les points entrent dans les objets imbriqués, comme dans resource_access.my-client.roles.",
-  "Roles": "Rôles"
+  "Roles": "Rôles",
+  "Tenant {name} created": "Organisation {name} créée",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "L'organisation n'a pas de comptes locaux. Indiquez qui devient Gestionnaire à la première connexion : ensuite les Gestionnaires attribuent les rôles.",
+  "Usernames of the first Tenant Managers": "Noms d'utilisateur des premiers Gestionnaires",
+  "As the provider says them (username claim), separated by commas.": "Tels que le fournisseur les indique (claim du nom d'utilisateur), séparés par des virgules.",
+  "Groups of the first Tenant Managers": "Groupes des premiers Gestionnaires",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "Toute personne appartenant à l'un de ces groupes du fournisseur. Séparés par des virgules.",
+  "Claim of the roles": "Claim des rôles",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "La vérification de la configuration et les claims du jeton sont dans l'onglet Connexion de l'organisation."
 }
