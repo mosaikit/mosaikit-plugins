@@ -269,3 +269,19 @@
 .fm-main > .msk-vlist { height: 100%; }
 .fm-vgrid { padding: 0 12px; }
 .fm-main > .msk-vlist .msk-vlist-inner { padding: 12px 0; }
+
+/* The sharing page (share_page): a table of ticks per person and the public link */
+.fm-share-page { padding: var(--sp-4, 16px) 24px; max-width: 920px; }
+.fm-share-title { margin: 0 0 var(--sp-3, 12px); font-size: 20px; overflow-wrap: anywhere; }
+.fm-share-note { margin: 0 0 var(--sp-3, 12px); color: var(--dim); font-size: 13px; }
+.fm-share-note.err { color: var(--err, #c0392b); }
+.fm-share-table { width: 100%; border-collapse: collapse; margin-bottom: var(--sp-3, 12px); }
+.fm-share-table th, .fm-share-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; }
+.fm-share-table thead th { font-weight: 600; color: var(--dim); }
+.fm-share-table .fm-share-tick { text-align: center; }
+.fm-share-who { display: block; font-weight: 600; }
+.fm-share-detail { display: block; color: var(--dim); font-size: 12px; }
+.fm-share-actions { margin-bottom: var(--sp-4, 16px); }
+.fm-share-link { border-top: 1px solid var(--line); padding-top: var(--sp-3, 12px); }
+.fm-share-link h2 { margin: 0 0 var(--sp-2, 8px); font-size: 15px; }
+.fm-share-url { font-family: ui-monospace, monospace; font-size: 12px; overflow-wrap: anywhere; user-select: all; }

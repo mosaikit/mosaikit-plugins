@@ -1,6 +1,6 @@
 id = "com.mosaikit.files"
 name = "Documents"
-version = "0.9.0"
+version = "0.10.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "folder"
@@ -22,6 +22,8 @@ label = "Documents"
 
 [ui]
 entry = "index.html"
+# the Share button of the platform opens this place with ?resource=<id>, instead of the dialog: the table of shares per person
+share_page = "sharing"
 
 [permissions]
 files = true
