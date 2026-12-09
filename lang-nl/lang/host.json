@@ -2299,5 +2299,6 @@
   "Groups it would mirror in the tenant": "Groepen die in de organisatie zouden worden gespiegeld",
   "Copy the claims": "De claims kopiëren",
   "The window was blocked: allow pop-ups for this site.": "Het venster is geblokkeerd: sta pop-ups toe voor deze site.",
-  "The test did not finish.": "De test is niet afgerond."
+  "The test did not finish.": "De test is niet afgerond.",
+  "The roles come from the identity provider": "De rollen komen van de identiteitsprovider"
 }

@@ -2299,5 +2299,6 @@
   "Groups it would mirror in the tenant": "المجموعات التي سيعكسها في المؤسسة",
   "Copy the claims": "نسخ الـ claims",
   "The window was blocked: allow pop-ups for this site.": "تم حظر النافذة: اسمح بالنوافذ المنبثقة لهذا الموقع.",
-  "The test did not finish.": "لم يكتمل الاختبار."
+  "The test did not finish.": "لم يكتمل الاختبار.",
+  "The roles come from the identity provider": "الأدوار تأتي من مزوّد الهوية"
 }

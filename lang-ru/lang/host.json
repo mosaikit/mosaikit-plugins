@@ -2299,5 +2299,6 @@
   "Groups it would mirror in the tenant": "Группы, которые были бы отражены в организации",
   "Copy the claims": "Копировать claims",
   "The window was blocked: allow pop-ups for this site.": "Окно заблокировано: разрешите всплывающие окна для этого сайта.",
-  "The test did not finish.": "Проверка не завершилась."
+  "The test did not finish.": "Проверка не завершилась.",
+  "The roles come from the identity provider": "Роли приходят от поставщика удостоверений"
 }

@@ -2299,5 +2299,6 @@
   "Groups it would mirror in the tenant": "Grupos que reflejaría en la organización",
   "Copy the claims": "Copiar los claims",
   "The window was blocked: allow pop-ups for this site.": "La ventana fue bloqueada: permite las ventanas emergentes de este sitio.",
-  "The test did not finish.": "La prueba no terminó."
+  "The test did not finish.": "La prueba no terminó.",
+  "The roles come from the identity provider": "Los roles vienen del proveedor de identidad"
 }

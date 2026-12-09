@@ -2299,5 +2299,6 @@
   "Groups it would mirror in the tenant": "将在组织中镜像的群组",
   "Copy the claims": "复制 claims",
   "The window was blocked: allow pop-ups for this site.": "窗口被拦截：请允许此网站的弹出窗口。",
-  "The test did not finish.": "测试未完成。"
+  "The test did not finish.": "测试未完成。",
+  "The roles come from the identity provider": "角色来自身份提供方"
 }
