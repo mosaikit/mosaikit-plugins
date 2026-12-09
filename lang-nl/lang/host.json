@@ -2283,5 +2283,22 @@
   "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "Met een waarde van Beheerder is een persoon Beheerder. Als er rijen Gebruiker zijn, kan alleen wie een van die waarden heeft zich aanmelden; zonder rijen melden alle anderen zich aan als Gebruiker.",
   "Add at least one value that makes a Tenant Manager": "Voeg ten minste één waarde toe die de rol van Beheerder geeft",
   "Claim of the groups": "Claim van de groepen",
-  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Punten gaan in geneste objecten, zoals in resource_access.my-client.groups."
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Punten gaan in geneste objecten, zoals in resource_access.my-client.groups.",
+  "Test the sign-in": "De aanmelding testen",
+  "Sign in with the provider in a new window to see the ID token it sends. Nobody is signed in and nothing is saved.": "Meld u aan bij de provider in een nieuw venster om het ID-token te zien dat die verstuurt. Niemand wordt aangemeld en er wordt niets opgeslagen.",
+  "Save the configuration first: the test uses the saved one.": "Sla eerst de configuratie op: de test gebruikt de opgeslagen configuratie.",
+  "Waiting for the sign-in in the other window…": "Wachten op de aanmelding in het andere venster…",
+  "ID token of the test": "ID-token van de test",
+  "The claims as the provider sent them, and what Mosaikit would do with them.": "De claims zoals de provider ze verstuurde, en wat Mosaikit ermee zou doen.",
+  "Username it would get": "Gebruikersnaam die de persoon zou krijgen",
+  "Role it would get": "Rol die de persoon zou krijgen",
+  "Refused: no allowed value": "Geweigerd: geen toegestane waarde",
+  "Roles are managed in Mosaikit": "De rollen worden beheerd in Mosaikit",
+  "Values found in the claim {claim}": "Waarden gevonden in de claim {claim}",
+  "Groups of the token (claim {claim})": "Groepen van het token (claim {claim})",
+  "Groups it would mirror in the tenant": "Groepen die in de organisatie zouden worden gespiegeld",
+  "Copy the claims": "De claims kopiëren",
+  "The window was blocked: allow pop-ups for this site.": "Het venster is geblokkeerd: sta pop-ups toe voor deze site.",
+  "The test did not finish.": "De test is niet afgerond.",
+  "The roles come from the identity provider": "De rollen komen van de identiteitsprovider"
 }
