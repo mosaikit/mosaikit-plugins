@@ -2264,5 +2264,15 @@
   "sees only": "只能看到",
   "The whole app": "整个应用",
   "What they may do": "允许的操作",
-  "Read and edit": "读取和编辑"
+  "Read and edit": "读取和编辑",
+  "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "留空：使用群组的 claim。用点号可进入嵌套对象，例如 resource_access.my-client.roles。",
+  "Roles": "角色",
+  "Tenant {name} created": "组织 {name} 已创建",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "该组织没有本地账户。请指明谁在首次登录时成为管理员：之后由管理员分配角色。",
+  "Usernames of the first Tenant Managers": "首批管理员的用户名",
+  "As the provider says them (username claim), separated by commas.": "与身份提供商给出的一致（用户名 claim），用逗号分隔。",
+  "Groups of the first Tenant Managers": "首批管理员的群组",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "属于身份提供商这些群组之一的人。用逗号分隔。",
+  "Claim of the roles": "角色 claim",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "配置检查和令牌的 claims 位于该组织的「登录」选项卡。"
 }

@@ -2264,5 +2264,15 @@
   "sees only": "видит только",
   "The whole app": "Всё приложение",
   "What they may do": "Что им разрешено",
-  "Read and edit": "Чтение и редактирование"
+  "Read and edit": "Чтение и редактирование",
+  "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Пусто: claim групп. Точки заходят во вложенные объекты, как в resource_access.my-client.roles.",
+  "Roles": "Роли",
+  "Tenant {name} created": "Организация {name} создана",
+  "The tenant has no local account. Name who becomes Tenant Manager at the first sign-in: after that, the Tenant Managers give the roles.": "У организации нет локальных учётных записей. Укажите, кто станет менеджером при первом входе: затем менеджеры назначают роли.",
+  "Usernames of the first Tenant Managers": "Имена пользователей первых менеджеров",
+  "As the provider says them (username claim), separated by commas.": "Как их указывает провайдер (claim имени пользователя), через запятую.",
+  "Groups of the first Tenant Managers": "Группы первых менеджеров",
+  "Whoever is in one of these groups of the provider. Separated by commas.": "Все, кто входит в одну из этих групп провайдера. Через запятую.",
+  "Claim of the roles": "Claim ролей",
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "Проверка конфигурации и claims токена находятся на вкладке «Вход» организации."
 }
