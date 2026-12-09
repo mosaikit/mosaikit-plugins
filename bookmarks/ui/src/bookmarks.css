@@ -87,3 +87,9 @@ a.msk-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .bk-noframe { margin: auto; max-width: 440px; padding: var(--sp-5, 24px); text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); }
 .bk-noframe p { margin: 0; color: var(--dim); }
 @media (prefers-reduced-motion: reduce) { .bk-card, .bk-pic { transition: none; } .bk-card:hover { transform: none; } .bk-card:hover .bk-pic { transform: none; } }
+.bk-public { display: flex; justify-content: center; padding: var(--sp-5, 24px) 16px; }
+.bk-public-card { width: min(560px, 100%); }
+.bk-public-title { margin: 0; font-size: 22px; line-height: 1.25; overflow-wrap: anywhere; }
+.bk-public-host { margin: 0; color: var(--dim); font-size: 13px; }
+.bk-public-card .btn { align-self: flex-start; text-decoration: none; }
+.bk-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }

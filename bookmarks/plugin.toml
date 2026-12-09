@@ -1,6 +1,6 @@
 id = "com.mosaikit.bookmarks"
 name = "Bookmarks"
-version = "0.6.0"
+version = "0.7.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "bookmark"
@@ -36,6 +36,7 @@ fields = [
 
 [ui]
 entry = "index.html"
+public_view = "public.html"
 
 [permissions]
 hooks = ["bookmarks"]
