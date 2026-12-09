@@ -2274,5 +2274,14 @@
   "Groups of the first Tenant Managers": "首批管理员的群组",
   "Whoever is in one of these groups of the provider. Separated by commas.": "属于身份提供商这些群组之一的人。用逗号分隔。",
   "Claim of the roles": "角色 claim",
-  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "配置检查和令牌的 claims 位于该组织的「登录」选项卡。"
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "配置检查和令牌的 claims 位于该组织的「登录」选项卡。",
+  "Roles of the provider": "提供商的角色",
+  "Value in the token": "令牌中的值",
+  "Role in Mosaikit": "Mosaikit 中的角色",
+  "Remove the row": "删除该行",
+  "Add a role": "添加角色",
+  "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "拥有管理员值的人是管理员。若有「用户」行，只有拥有其中某个值的人才能登录；若没有，其余所有人都以用户身份登录。",
+  "Add at least one value that makes a Tenant Manager": "至少添加一个赋予管理员角色的值",
+  "Claim of the groups": "群组的 claim",
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "用点号可进入嵌套对象，例如 resource_access.my-client.groups。"
 }

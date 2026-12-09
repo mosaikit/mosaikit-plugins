@@ -2274,5 +2274,14 @@
   "Groups of the first Tenant Managers": "Groupes des premiers Gestionnaires",
   "Whoever is in one of these groups of the provider. Separated by commas.": "Toute personne appartenant à l'un de ces groupes du fournisseur. Séparés par des virgules.",
   "Claim of the roles": "Claim des rôles",
-  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "La vérification de la configuration et les claims du jeton sont dans l'onglet Connexion de l'organisation."
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "La vérification de la configuration et les claims du jeton sont dans l'onglet Connexion de l'organisation.",
+  "Roles of the provider": "Rôles du fournisseur",
+  "Value in the token": "Valeur dans le jeton",
+  "Role in Mosaikit": "Rôle dans Mosaikit",
+  "Remove the row": "Retirer la ligne",
+  "Add a role": "Ajouter un rôle",
+  "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "Avec une valeur de Gestionnaire, la personne est Gestionnaire. S'il y a des lignes Utilisateur, seules les personnes ayant l'une de ces valeurs peuvent se connecter ; sans ligne, tous les autres se connectent comme Utilisateurs.",
+  "Add at least one value that makes a Tenant Manager": "Ajoutez au moins une valeur qui donne le rôle de Gestionnaire",
+  "Claim of the groups": "Claim des groupes",
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Les points entrent dans les objets imbriqués, comme dans resource_access.my-client.groups."
 }

@@ -2274,5 +2274,14 @@
   "Groups of the first Tenant Managers": "Группы первых менеджеров",
   "Whoever is in one of these groups of the provider. Separated by commas.": "Все, кто входит в одну из этих групп провайдера. Через запятую.",
   "Claim of the roles": "Claim ролей",
-  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "Проверка конфигурации и claims токена находятся на вкладке «Вход» организации."
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "Проверка конфигурации и claims токена находятся на вкладке «Вход» организации.",
+  "Roles of the provider": "Роли провайдера",
+  "Value in the token": "Значение в токене",
+  "Role in Mosaikit": "Роль в Mosaikit",
+  "Remove the row": "Убрать строку",
+  "Add a role": "Добавить роль",
+  "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "Кто имеет значение менеджера, тот менеджер. Если есть строки Пользователей, войти может только тот, у кого есть одно из этих значений; если их нет, все остальные входят как Пользователи.",
+  "Add at least one value that makes a Tenant Manager": "Добавьте хотя бы одно значение, дающее роль менеджера",
+  "Claim of the groups": "Claim групп",
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "Точки заходят во вложенные объекты, как в resource_access.my-client.groups."
 }
