@@ -2264,5 +2264,7 @@
   "sees only": "voit uniquement",
   "The whole app": "Toute l’application",
   "What they may do": "Ce qu’ils peuvent faire",
-  "Read and edit": "Lecture et modification"
+  "Read and edit": "Lecture et modification",
+  "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Vide : le claim des groupes. Les points entrent dans les objets imbriqués, comme dans resource_access.my-client.roles.",
+  "Roles": "Rôles"
 }
