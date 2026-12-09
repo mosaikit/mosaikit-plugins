@@ -2274,5 +2274,14 @@
   "Groups of the first Tenant Managers": "مجموعات المديرين الأوائل",
   "Whoever is in one of these groups of the provider. Separated by commas.": "كل من ينتمي إلى إحدى هذه المجموعات لدى المزوّد. مفصولة بفواصل.",
   "Claim of the roles": "claim الأدوار",
-  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "فحص الإعدادات وclaims الرمز موجودان في تبويب تسجيل الدخول الخاص بالمؤسسة."
+  "The check of the configuration and the claims of the token are on the Sign-in tab of the tenant.": "فحص الإعدادات وclaims الرمز موجودان في تبويب تسجيل الدخول الخاص بالمؤسسة.",
+  "Roles of the provider": "أدوار المزوّد",
+  "Value in the token": "القيمة في الرمز",
+  "Role in Mosaikit": "الدور في Mosaikit",
+  "Remove the row": "إزالة الصف",
+  "Add a role": "إضافة دور",
+  "With a Tenant Manager value, a person is a Tenant Manager. If there are User rows, only people with one of those values can sign in; with none, everybody else signs in as a User.": "من لديه قيمة مدير فهو مدير. إذا وُجدت صفوف للمستخدمين فلا يدخل إلا من لديه إحدى هذه القيم؛ وإن لم توجد فيدخل كل الآخرين كمستخدمين.",
+  "Add at least one value that makes a Tenant Manager": "أضف قيمة واحدة على الأقل تمنح دور المدير",
+  "Claim of the groups": "claim المجموعات",
+  "Dots walk into nested objects, as in resource_access.my-client.groups.": "تدخل النقاط في الكائنات المتداخلة، كما في resource_access.my-client.groups."
 }
