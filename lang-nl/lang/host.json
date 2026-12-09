@@ -2264,5 +2264,7 @@
   "sees only": "ziet alleen",
   "The whole app": "De hele app",
   "What they may do": "Wat ze mogen doen",
-  "Read and edit": "Lezen en bewerken"
+  "Read and edit": "Lezen en bewerken",
+  "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "Leeg: de claim van de groepen. Punten gaan in geneste objecten, zoals in resource_access.my-client.roles.",
+  "Roles": "Rollen"
 }

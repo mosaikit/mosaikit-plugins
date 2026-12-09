@@ -2264,5 +2264,7 @@
   "sees only": "يرى فقط",
   "The whole app": "التطبيق بالكامل",
   "What they may do": "ما يمكنهم فعله",
-  "Read and edit": "القراءة والتعديل"
+  "Read and edit": "القراءة والتعديل",
+  "Empty: the claim of the groups. Dots walk into nested objects, as in resource_access.my-client.roles.": "فارغ: مطالبة المجموعات. تدخل النقاط في الكائنات المتداخلة، كما في resource_access.my-client.roles.",
+  "Roles": "الأدوار"
 }
