@@ -70,5 +70,6 @@
   "Saved": "Guardado",
   "The platform key is used again": "Se vuelve a usar la clave de la plataforma",
   "Using the key of the platform": "Se usa la clave de la plataforma",
-  "Using the key of this tenant": "Se usa la clave de esta organización"
+  "Using the key of this tenant": "Se usa la clave de esta organización",
+  "The Administrator has not allowed this tenant to bring its own key.": "El Administrador no ha permitido que esta organización use una clave propia."
 }

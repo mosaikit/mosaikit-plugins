@@ -429,11 +429,11 @@ function mount(msk: Msk) {
       }
     })
     void refresh()
-    // the key of the tenant: the kernel answers only a Tenant Manager, and only when the Administrator allows it
-    void keySection(body)
     return [body]
   }
 
+  // the key of the tenant: a section of the Tenant Manager's settings (`settings_page`); the kernel answers only a Tenant
+  // Manager, and only when the Administrator allows it
   async function keySection(body: HTMLElement) {
     let s: AssistantSettings
     try {
@@ -491,6 +491,13 @@ function mount(msk: Msk) {
     root.replaceChildren(...parts)
   }
 
+  // the page of the Tenant Manager's settings (`[ui] settings_page`): only the key of the tenant
+  if (msk.at === 'tenant-key') {
+    const body = el('div', { class: 'as-body' })
+    root.replaceChildren(body)
+    void keySection(body).then(() => body.childElementCount || body.append(el('p', { class: 'as-dim' }, tr().keyOff)))
+    return
+  }
   msk.onContext(() => render())
   // Escape inside the frame closes the side panel of the shell (the key never reaches the host page)
   if (msk.at === 'panel') document.addEventListener('keydown', (e) => e.key === 'Escape' && !e.defaultPrevented && void msk.assistant.close().catch(() => {}))

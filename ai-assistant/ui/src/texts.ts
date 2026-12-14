@@ -22,7 +22,7 @@ const en = {
   tNone: 'No tokens yet.', tRevoke: 'Revoke', tCreated: 'Created {d}', tUsed: 'last used {d}', tNeverUsed: 'never used', tExpires: 'expires {d}', tReadOnly: 'read-only', tWrites: 'may write',
   tShownOnce: 'Copy it now: it is shown only once.', tServer: 'Address of the MCP server', tConfig: 'Settings for Claude Desktop (claude_desktop_config.json)', copy: 'Copy', copied: 'Copied',
   tRevokeTitle: 'Revoke this token?', tRevokeText: 'The client that uses “{n}” stops working at once.', tCreateFailed: 'Could not create the token: ',
-  keyTitle: 'Key of this tenant', keyText: 'The Administrator allows this tenant to bring its own key. The cost and the data go to your account at the provider.',
+  keyTitle: 'Key of this tenant', keyOff: 'The Administrator has not allowed this tenant to bring its own key.', keyText: 'The Administrator allows this tenant to bring its own key. The cost and the data go to your account at the provider.',
   kProvider: 'Provider', kModel: 'Model', kKey: 'Key', kKeySaved: 'A key is saved: write another to replace it', kSave: 'Save the key', kClear: 'Use the platform key', kSaved: 'Saved', kCleared: 'The platform key is used again',
   usingPlatform: 'Using the key of the platform', usingTenant: 'Using the key of this tenant',
 }
@@ -49,7 +49,7 @@ const it: Texts = {
   tNone: 'Ancora nessun token.', tRevoke: 'Revoca', tCreated: 'Creato {d}', tUsed: 'ultimo uso {d}', tNeverUsed: 'mai usato', tExpires: 'scade {d}', tReadOnly: 'sola lettura', tWrites: 'può scrivere',
   tShownOnce: 'Copialo ora: viene mostrato una sola volta.', tServer: 'Indirizzo del server MCP', tConfig: 'Impostazioni per Claude Desktop (claude_desktop_config.json)', copy: 'Copia', copied: 'Copiato',
   tRevokeTitle: 'Revocare questo token?', tRevokeText: 'Il client che usa “{n}” smette subito di funzionare.', tCreateFailed: 'Impossibile creare il token: ',
-  keyTitle: 'Chiave di questo tenant', keyText: 'L’Amministratore permette a questo tenant di portare una chiave propria. Il costo e i dati vanno sul tuo account presso il provider.',
+  keyTitle: 'Chiave di questo tenant', keyOff: 'L’Amministratore non ha permesso a questo tenant di portare una chiave propria.', keyText: 'L’Amministratore permette a questo tenant di portare una chiave propria. Il costo e i dati vanno sul tuo account presso il provider.',
   kProvider: 'Provider', kModel: 'Modello', kKey: 'Chiave', kKeySaved: 'Una chiave è salvata: scrivine un’altra per sostituirla', kSave: 'Salva la chiave', kClear: 'Usa la chiave della piattaforma', kSaved: 'Salvato', kCleared: 'Si usa di nuovo la chiave della piattaforma',
   usingPlatform: 'Si usa la chiave della piattaforma', usingTenant: 'Si usa la chiave di questo tenant',
 }

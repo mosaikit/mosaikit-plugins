@@ -1,6 +1,6 @@
 id = "com.mosaikit.ai-assistant"
 name = "AI Assistant"
-version = "0.1.0"
+version = "0.2.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "sparkles"
@@ -31,6 +31,8 @@ fields = [
 
 [ui]
 entry = "index.html"
+# the key of the tenant, as a section of the Tenant Manager's settings (when the Administrator allows it)
+settings_page = "tenant-key"
 
 # the microphone, for the commands by voice (the speech recognition of the browser)
 [permissions]
