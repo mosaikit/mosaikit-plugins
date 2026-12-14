@@ -70,5 +70,6 @@
   "Saved": "تم الحفظ",
   "The platform key is used again": "يُستخدم مفتاح المنصة مرة أخرى",
   "Using the key of the platform": "يُستخدم مفتاح المنصة",
-  "Using the key of this tenant": "يُستخدم مفتاح هذه المؤسسة"
+  "Using the key of this tenant": "يُستخدم مفتاح هذه المؤسسة",
+  "The Administrator has not allowed this tenant to bring its own key.": "لم يسمح المسؤول لهذه المؤسسة باستخدام مفتاح خاص بها."
 }

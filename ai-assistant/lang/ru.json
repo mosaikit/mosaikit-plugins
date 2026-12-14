@@ -70,5 +70,6 @@
   "Saved": "Сохранено",
   "The platform key is used again": "Снова используется ключ платформы",
   "Using the key of the platform": "Используется ключ платформы",
-  "Using the key of this tenant": "Используется ключ этой организации"
+  "Using the key of this tenant": "Используется ключ этой организации",
+  "The Administrator has not allowed this tenant to bring its own key.": "Администратор не разрешил этой организации использовать собственный ключ."
 }

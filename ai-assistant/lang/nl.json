@@ -70,5 +70,6 @@
   "Saved": "Opgeslagen",
   "The platform key is used again": "De sleutel van het platform wordt weer gebruikt",
   "Using the key of the platform": "De sleutel van het platform wordt gebruikt",
-  "Using the key of this tenant": "De sleutel van deze organisatie wordt gebruikt"
+  "Using the key of this tenant": "De sleutel van deze organisatie wordt gebruikt",
+  "The Administrator has not allowed this tenant to bring its own key.": "De beheerder heeft deze organisatie niet toegestaan een eigen sleutel te gebruiken."
 }

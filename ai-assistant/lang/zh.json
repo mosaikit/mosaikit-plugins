@@ -70,5 +70,6 @@
   "Saved": "已保存",
   "The platform key is used again": "已重新使用平台密钥",
   "Using the key of the platform": "正在使用平台密钥",
-  "Using the key of this tenant": "正在使用此组织的密钥"
+  "Using the key of this tenant": "正在使用此组织的密钥",
+  "The Administrator has not allowed this tenant to bring its own key.": "管理员未允许此组织使用自己的密钥。"
 }

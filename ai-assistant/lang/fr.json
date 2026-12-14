@@ -70,5 +70,6 @@
   "Saved": "Enregistré",
   "The platform key is used again": "La clé de la plateforme est de nouveau utilisée",
   "Using the key of the platform": "Clé de la plateforme utilisée",
-  "Using the key of this tenant": "Clé de cette organisation utilisée"
+  "Using the key of this tenant": "Clé de cette organisation utilisée",
+  "The Administrator has not allowed this tenant to bring its own key.": "L’Administrateur n’a pas autorisé cette organisation à utiliser sa propre clé."
 }
