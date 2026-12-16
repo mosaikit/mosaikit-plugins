@@ -1,6 +1,7 @@
 // UI of the AI Assistant: a chat with the assistant of the kernel, the saved chats (create, rename, resume, delete) and the
 // access tokens for outside AI clients. The kernel runs the tools as the person; a tool that writes comes back as a proposal and
 // the HOST (not this page) asks the person to confirm it, so nothing here can run a change on its own.
+import { copyText } from '@mosaikit/plugin-api'
 import '@mosaikit/plugin-api/style.css'
 import './assistant.css'
 import {
@@ -378,7 +379,7 @@ function mount(msk: Msk) {
 
     const copy = async (text: string, b: HTMLButtonElement) => {
       try {
-        await navigator.clipboard.writeText(text)
+        await copyText(text)
         b.textContent = tr().copied
       } catch {
         /* the text is selectable */
