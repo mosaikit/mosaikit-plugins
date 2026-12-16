@@ -3,6 +3,7 @@
 // manage) and the action of the share (Download), and the public link below. Everything goes through the sharing calls
 // of the host (`msk.shares`, `setShare`, `removeShare`, `pickPrincipals`, `publicLink`), so the rules are those of the
 // dialog of the shell: the person must manage the item. Every text is a DOM text node.
+import { copyText } from '@mosaikit/plugin-api'
 import { confirmDialog, el, errText, type Msk, type PublicLinkState, type ShareList, type SharePrincipal } from '@mosaikit/plugin-api'
 import { t } from './i18n.ts'
 
@@ -185,7 +186,7 @@ export class SharePage {
     if (this.fresh) {
       const url = this.fresh
       const copy = el('button', { type: 'button', class: 'msk-btn ghost' }, t('Copy link'))
-      copy.onclick = () => void navigator.clipboard.writeText(url).then(() => this.msk.toast(t('Link copied')), () => this.msk.toast(t('Could not copy the link'), true))
+      copy.onclick = () => void copyText(url).then(() => this.msk.toast(t('Link copied')), () => this.msk.toast(t('Could not copy the link'), true))
       box.append(el('p', { class: 'fm-share-url', 'data-testid': 'share-link-url' }, url), copy)
     }
     return box

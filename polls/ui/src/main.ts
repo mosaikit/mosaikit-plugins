@@ -1,6 +1,7 @@
 // UI of the Polls plugin: the list of polls, one poll with its options and its results as live bars, and the form.
 // Results come from the command `polls.results` (it decides what this person may see); a small frame on the realtime
 // channel `results` tells the others to ask again, so the bars move without reloading.
+import { copyText } from '@mosaikit/plugin-api'
 import '@mosaikit/plugin-api/style.css'
 import './polls.css'
 import {
@@ -406,7 +407,7 @@ function mount(msk: Msk) {
     })
     copy.addEventListener('click', () => {
       if (!url) return
-      void navigator.clipboard?.writeText(url).then(
+      void copyText(url).then(
         () => toast(tr().qrCopied, { tone: 'ok' }),
         () => undefined,
       )

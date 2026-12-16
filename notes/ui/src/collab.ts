@@ -7,6 +7,7 @@
 // fixed client id (so two seeds of the same text are the same operations and do not add up); everyone else starts empty and asks the
 // people there for the document (`sv`, the state vector), who answer with what it lacks (`up`). A client is a tab (`cid`), not a person:
 // two tabs of the same person edit together too.
+import { newUuid } from '@mosaikit/plugin-api'
 import * as Y from 'yjs'
 import { avatarStack, el, type Msk, type RealtimeChannel, type RealtimePerson } from '@mosaikit/plugin-api'
 
@@ -87,7 +88,7 @@ const WAIT_MS = 1200
  */
 export function editTogether(msk: Msk, ta: HTMLTextAreaElement, resource: string, labels: TogetherLabels, where: HTMLElement): Together {
   const me = msk.user?.id ?? ''
-  const cid = crypto.randomUUID()
+  const cid = newUuid()
   const initial = ta.value
   const bar = el('div', { class: 'ncollab', 'aria-live': 'polite' })
   bar.hidden = true

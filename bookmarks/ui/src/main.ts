@@ -3,6 +3,7 @@
 // the list kept in this browser). Like the Sites plugin did for a site by address, the host looks at the page
 // (`msk.web.probe`, permission `web`): when the bookmark is saved, to fill the title and the picture that are missing, and at
 // every open in a frame, because a site that forbids framing opens in a new tab. Every text is a DOM text node.
+import { copyText } from '@mosaikit/plugin-api'
 import '@mosaikit/plugin-api/style.css'
 import './bookmarks.css'
 import {
@@ -211,7 +212,7 @@ function mount(msk: Msk) {
   const copyLink = async (b: Bookmark) => {
     let done = false
     try {
-      await navigator.clipboard.writeText(b.url)
+      await copyText(b.url)
       done = true
     } catch {
       // a frame without the clipboard permission: select the text of a hidden box and copy it the old way

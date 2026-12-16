@@ -3,6 +3,7 @@
 // calls), live over the channels of the platform. The data is read and written with the commands of the logic; what arrives
 // on a channel is only a hint (which message changed), every client reads the data again, so nothing a person sends can
 // pose as someone else.
+import { copyText } from '@mosaikit/plugin-api'
 import {
   avatar,
   avatarStack,
@@ -929,7 +930,7 @@ export function mountChats(msk: Msk, app: HTMLElement, opts: { nav?: HTMLElement
 
   const copy = async (text: string) => {
     try {
-      await navigator.clipboard.writeText(text)
+      await copyText(text)
       toast(tr().copied, { tone: 'ok', ms: 1500 })
     } catch {
       // the browser refused: nothing to say

@@ -1,4 +1,5 @@
 // The editor of a board: toolbar, the SVG canvas with its tools, live editing with the people who have the board open, and saving.
+import { newUuid } from '@mosaikit/plugin-api'
 import { avatarStack, dialog, el, errText, toast, type Msk, type Row } from '@mosaikit/plugin-api'
 import { bgPattern, drawObject, exportPng, exportSvg, s, svgText } from './canvas.ts'
 import {
@@ -59,7 +60,7 @@ export function openEditor(o: EditorOptions): { el: HTMLElement; destroy: () => 
   const canWrite = canEdit(row.my_level)
   const me = msk.user?.id ?? ''
   const myName = String((msk.user as { name?: string } | undefined)?.name ?? '')
-  const cid = crypto.randomUUID()
+  const cid = newUuid()
   const board = new Board()
   applySnapshot(board.doc, String(row.values.snapshot ?? ''))
   let bg = board.bg ?? (['dots', 'grid'].includes(String(row.values.bg)) ? String(row.values.bg) : 'plain')

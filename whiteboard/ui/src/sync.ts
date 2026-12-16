@@ -9,6 +9,7 @@
 // - a frame is at most 16 KB: an update that does not fit is cut in raw pieces (`part`) that the receiver puts together again;
 // - only a writer sends (the kernel refuses a reader anyway); what arrives from a person that says they are a reader is ignored;
 // - a reader cannot ask: a writer who sees a reader arrive sends them the whole state.
+import { newUuid } from '@mosaikit/plugin-api'
 import * as Y from 'yjs'
 import { acceptsFrom, personColor, throttle, type Obj, type ObjType } from './logic.ts'
 
@@ -36,7 +37,7 @@ export type Wire =
   | { t: 'part'; g: string; i: number; n: number; d: string; c: string }
 
 /** An update as the messages to send: one `up` when it fits a frame, else the `part`s of it. */
-export function frames(update: Uint8Array, cid: string, group: string = crypto.randomUUID().slice(0, 8)): Wire[] {
+export function frames(update: Uint8Array, cid: string, group: string = newUuid().slice(0, 8)): Wire[] {
   const b = toB64(update)
   if (b.length <= MAX_FRAME_B64) return [{ t: 'up', u: b, c: cid }]
   const n = Math.ceil(update.length / PIECE_BYTES)
