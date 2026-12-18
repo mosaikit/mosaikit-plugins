@@ -2300,5 +2300,16 @@
   "Copy the claims": "Копировать claims",
   "The window was blocked: allow pop-ups for this site.": "Окно заблокировано: разрешите всплывающие окна для этого сайта.",
   "The test did not finish.": "Проверка не завершилась.",
-  "The roles come from the identity provider": "Роли приходят от поставщика удостоверений"
+  "The roles come from the identity provider": "Роли приходят от поставщика удостоверений",
+  "Choose the default model: load the list, or write its name (for example {name}).": "Выберите модель по умолчанию: загрузите список или напишите её название (например, {name}).",
+  "For OpenAI-compatible servers such as Ollama the address usually ends in /v1.": "Для OpenAI-совместимых серверов, таких как Ollama, адрес обычно заканчивается на /v1.",
+  "Choose the default one (used when a person has not chosen another) and tick the others people may use. Tenant Managers may use every model of the provider.": "Выберите модель по умолчанию (она используется, если человек не выбрал другую) и отметьте остальные, которые люди могут использовать. Менеджеры организации могут использовать все модели провайдера.",
+  "Allowed": "Разрешено",
+  "The list is not loaded: write the name of the default model.": "Список не загружен: напишите название модели по умолчанию.",
+  "Fill in the provider, the address and the key: the list of the models comes here.": "Укажите провайдера, адрес и ключ: список моделей появится здесь.",
+  "The plugin “AI assistant” is not installed: without it the assistant has no icon in any tenant. Install it in System › Plugins.": "Плагин «ИИ-ассистент» не установлен: без него у ассистента нет значка ни в одной организации. Установите его в разделе Система › Плагины.",
+  "The plugin “AI assistant” is off in every tenant: the assistant has no icon until it is made available and turned on in System › Plugins and by each Tenant Manager.": "Плагин «ИИ-ассистент» выключен во всех организациях: у ассистента нет значка, пока плагин не станет доступным в разделе Система › Плагины и не будет включён каждым менеджером организации.",
+  "The plugin “AI assistant” is on in {n} of {m} tenants: only there the assistant has its icon.": "Плагин «ИИ-ассистент» включён в {n} из {m} организаций: значок ассистента есть только там.",
+  "The AI assistant is set up by the Administrator, but its plugin is off for the tenant: turn it on to show the assistant icon in the top bar.": "ИИ-ассистент настроен администратором, но его плагин выключен для организации: включите его, чтобы значок ассистента появился в верхней панели.",
+  "The AI assistant is set up by the Administrator, but its plugin is not available to the tenant: ask the Administrator for it to show the assistant icon in the top bar.": "ИИ-ассистент настроен администратором, но его плагин недоступен для организации: попросите администратора, чтобы значок ассистента появился в верхней панели."
 }

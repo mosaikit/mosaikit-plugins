@@ -2300,5 +2300,16 @@
   "Copy the claims": "نسخ الـ claims",
   "The window was blocked: allow pop-ups for this site.": "تم حظر النافذة: اسمح بالنوافذ المنبثقة لهذا الموقع.",
   "The test did not finish.": "لم يكتمل الاختبار.",
-  "The roles come from the identity provider": "الأدوار تأتي من مزوّد الهوية"
+  "The roles come from the identity provider": "الأدوار تأتي من مزوّد الهوية",
+  "Choose the default model: load the list, or write its name (for example {name}).": "اختر النموذج الافتراضي: حمّل القائمة أو اكتب اسمه (مثل {name}).",
+  "For OpenAI-compatible servers such as Ollama the address usually ends in /v1.": "في الخوادم المتوافقة مع OpenAI مثل Ollama، ينتهي العنوان عادةً بـ /v1.",
+  "Choose the default one (used when a person has not chosen another) and tick the others people may use. Tenant Managers may use every model of the provider.": "اختر النموذج الافتراضي (يُستخدم عندما لا يختار الشخص نموذجًا آخر) وحدّد النماذج الأخرى التي يمكن للأشخاص استخدامها. يمكن لمديري المؤسسة استخدام جميع نماذج المزوّد.",
+  "Allowed": "مسموح",
+  "The list is not loaded: write the name of the default model.": "لم تُحمَّل القائمة: اكتب اسم النموذج الافتراضي.",
+  "Fill in the provider, the address and the key: the list of the models comes here.": "أدخل المزوّد والعنوان والمفتاح: ستظهر قائمة النماذج هنا.",
+  "The plugin “AI assistant” is not installed: without it the assistant has no icon in any tenant. Install it in System › Plugins.": "إضافة «مساعد الذكاء الاصطناعي» غير مثبّتة: بدونها لا توجد أيقونة للمساعد في أي مؤسسة. ثبّتها من النظام › الإضافات.",
+  "The plugin “AI assistant” is off in every tenant: the assistant has no icon until it is made available and turned on in System › Plugins and by each Tenant Manager.": "إضافة «مساعد الذكاء الاصطناعي» متوقفة في كل المؤسسات: لا توجد أيقونة للمساعد حتى تُتاح من النظام › الإضافات ويفعّلها كل مدير مؤسسة.",
+  "The plugin “AI assistant” is on in {n} of {m} tenants: only there the assistant has its icon.": "إضافة «مساعد الذكاء الاصطناعي» مفعّلة في {n} من أصل {m} مؤسسات: الأيقونة موجودة هناك فقط.",
+  "The AI assistant is set up by the Administrator, but its plugin is off for the tenant: turn it on to show the assistant icon in the top bar.": "تم إعداد مساعد الذكاء الاصطناعي من قبل المسؤول، لكن إضافته متوقفة في المؤسسة: فعّلها لإظهار أيقونة المساعد في الشريط العلوي.",
+  "The AI assistant is set up by the Administrator, but its plugin is not available to the tenant: ask the Administrator for it to show the assistant icon in the top bar.": "تم إعداد مساعد الذكاء الاصطناعي من قبل المسؤول، لكن إضافته غير متاحة للمؤسسة: اطلبها من المسؤول لإظهار أيقونة المساعد في الشريط العلوي."
 }
