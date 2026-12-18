@@ -2300,5 +2300,16 @@
   "Copy the claims": "复制 claims",
   "The window was blocked: allow pop-ups for this site.": "窗口被拦截：请允许此网站的弹出窗口。",
   "The test did not finish.": "测试未完成。",
-  "The roles come from the identity provider": "角色来自身份提供方"
+  "The roles come from the identity provider": "角色来自身份提供方",
+  "Choose the default model: load the list, or write its name (for example {name}).": "请选择默认模型：加载列表，或直接写出它的名称（例如 {name}）。",
+  "For OpenAI-compatible servers such as Ollama the address usually ends in /v1.": "对于与 OpenAI 兼容的服务器（如 Ollama），地址通常以 /v1 结尾。",
+  "Choose the default one (used when a person has not chosen another) and tick the others people may use. Tenant Managers may use every model of the provider.": "请选择默认模型（当用户没有选择其他模型时使用），并勾选其他允许用户使用的模型。组织管理员可以使用该提供商的所有模型。",
+  "Allowed": "允许",
+  "The list is not loaded: write the name of the default model.": "列表尚未加载：请写出默认模型的名称。",
+  "Fill in the provider, the address and the key: the list of the models comes here.": "请填写提供商、地址和密钥：模型列表会显示在这里。",
+  "The plugin “AI assistant” is not installed: without it the assistant has no icon in any tenant. Install it in System › Plugins.": "“AI 助手”插件尚未安装：没有它，助手在任何组织中都没有图标。请在 系统 › 插件 中安装。",
+  "The plugin “AI assistant” is off in every tenant: the assistant has no icon until it is made available and turned on in System › Plugins and by each Tenant Manager.": "“AI 助手”插件在所有组织中均已关闭：在 系统 › 插件 中开放并由各组织管理员开启之前，助手没有图标。",
+  "The plugin “AI assistant” is on in {n} of {m} tenants: only there the assistant has its icon.": "“AI 助手”插件已在 {m} 个组织中的 {n} 个开启：只有这些组织里的助手才有图标。",
+  "The AI assistant is set up by the Administrator, but its plugin is off for the tenant: turn it on to show the assistant icon in the top bar.": "AI 助手已由管理员设置，但其插件在该组织中已关闭：请开启它，顶部栏才会显示助手图标。",
+  "The AI assistant is set up by the Administrator, but its plugin is not available to the tenant: ask the Administrator for it to show the assistant icon in the top bar.": "AI 助手已由管理员设置，但其插件对该组织不可用：请向管理员申请，顶部栏才会显示助手图标。"
 }

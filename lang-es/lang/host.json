@@ -2300,5 +2300,16 @@
   "Copy the claims": "Copiar los claims",
   "The window was blocked: allow pop-ups for this site.": "La ventana fue bloqueada: permite las ventanas emergentes de este sitio.",
   "The test did not finish.": "La prueba no terminó.",
-  "The roles come from the identity provider": "Los roles vienen del proveedor de identidad"
+  "The roles come from the identity provider": "Los roles vienen del proveedor de identidad",
+  "Choose the default model: load the list, or write its name (for example {name}).": "Elige el modelo predeterminado: carga la lista o escribe su nombre (por ejemplo {name}).",
+  "For OpenAI-compatible servers such as Ollama the address usually ends in /v1.": "En los servidores compatibles con OpenAI, como Ollama, la dirección suele terminar en /v1.",
+  "Choose the default one (used when a person has not chosen another) and tick the others people may use. Tenant Managers may use every model of the provider.": "Elige el predeterminado (se usa cuando una persona no ha elegido otro) y marca los demás que las personas pueden usar. Los Gestores de la organización pueden usar todos los modelos del proveedor.",
+  "Allowed": "Permitido",
+  "The list is not loaded: write the name of the default model.": "La lista no está cargada: escribe el nombre del modelo predeterminado.",
+  "Fill in the provider, the address and the key: the list of the models comes here.": "Rellena el proveedor, la dirección y la clave: la lista de modelos aparece aquí.",
+  "The plugin “AI assistant” is not installed: without it the assistant has no icon in any tenant. Install it in System › Plugins.": "El plugin «Asistente de IA» no está instalado: sin él el asistente no tiene icono en ninguna organización. Instálalo en Sistema › Plugins.",
+  "The plugin “AI assistant” is off in every tenant: the assistant has no icon until it is made available and turned on in System › Plugins and by each Tenant Manager.": "El plugin «Asistente de IA» está apagado en todas las organizaciones: el asistente no tiene icono hasta que se hace disponible en Sistema › Plugins y cada Gestor de la organización lo enciende.",
+  "The plugin “AI assistant” is on in {n} of {m} tenants: only there the assistant has its icon.": "El plugin «Asistente de IA» está encendido en {n} de {m} organizaciones: solo allí el asistente tiene su icono.",
+  "The AI assistant is set up by the Administrator, but its plugin is off for the tenant: turn it on to show the assistant icon in the top bar.": "El asistente de IA está configurado por el Administrador, pero su plugin está apagado para la organización: enciéndelo para mostrar el icono del asistente en la barra superior.",
+  "The AI assistant is set up by the Administrator, but its plugin is not available to the tenant: ask the Administrator for it to show the assistant icon in the top bar.": "El asistente de IA está configurado por el Administrador, pero su plugin no está disponible para la organización: pídeselo al Administrador para mostrar el icono del asistente en la barra superior."
 }

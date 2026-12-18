@@ -2300,5 +2300,16 @@
   "Copy the claims": "De claims kopiëren",
   "The window was blocked: allow pop-ups for this site.": "Het venster is geblokkeerd: sta pop-ups toe voor deze site.",
   "The test did not finish.": "De test is niet afgerond.",
-  "The roles come from the identity provider": "De rollen komen van de identiteitsprovider"
+  "The roles come from the identity provider": "De rollen komen van de identiteitsprovider",
+  "Choose the default model: load the list, or write its name (for example {name}).": "Kies het standaardmodel: laad de lijst of schrijf de naam op (bijvoorbeeld {name}).",
+  "For OpenAI-compatible servers such as Ollama the address usually ends in /v1.": "Bij OpenAI-compatibele servers zoals Ollama eindigt het adres meestal op /v1.",
+  "Choose the default one (used when a person has not chosen another) and tick the others people may use. Tenant Managers may use every model of the provider.": "Kies het standaardmodel (gebruikt wanneer iemand geen ander model heeft gekozen) en vink de andere aan die mensen mogen gebruiken. Organisatiebeheerders mogen alle modellen van de provider gebruiken.",
+  "Allowed": "Toegestaan",
+  "The list is not loaded: write the name of the default model.": "De lijst is niet geladen: schrijf de naam van het standaardmodel op.",
+  "Fill in the provider, the address and the key: the list of the models comes here.": "Vul de provider, het adres en de sleutel in: de lijst met modellen verschijnt hier.",
+  "The plugin “AI assistant” is not installed: without it the assistant has no icon in any tenant. Install it in System › Plugins.": "De plug-in ‘AI-assistent’ is niet geïnstalleerd: zonder die plug-in heeft de assistent in geen enkele organisatie een pictogram. Installeer hem in Systeem › Plugins.",
+  "The plugin “AI assistant” is off in every tenant: the assistant has no icon until it is made available and turned on in System › Plugins and by each Tenant Manager.": "De plug-in ‘AI-assistent’ staat in elke organisatie uit: de assistent heeft geen pictogram totdat hij beschikbaar is gemaakt in Systeem › Plugins en door elke organisatiebeheerder is aangezet.",
+  "The plugin “AI assistant” is on in {n} of {m} tenants: only there the assistant has its icon.": "De plug-in ‘AI-assistent’ staat aan in {n} van de {m} organisaties: alleen daar heeft de assistent zijn pictogram.",
+  "The AI assistant is set up by the Administrator, but its plugin is off for the tenant: turn it on to show the assistant icon in the top bar.": "De AI-assistent is door de beheerder ingesteld, maar de plug-in ervan staat uit voor de organisatie: zet hem aan om het pictogram van de assistent in de bovenbalk te tonen.",
+  "The AI assistant is set up by the Administrator, but its plugin is not available to the tenant: ask the Administrator for it to show the assistant icon in the top bar.": "De AI-assistent is door de beheerder ingesteld, maar de plug-in ervan is niet beschikbaar voor de organisatie: vraag de beheerder erom om het pictogram van de assistent in de bovenbalk te tonen."
 }
