@@ -2475,5 +2475,10 @@
   "Sign-in page": "Aanmeldpagina",
   "Whether people find this organization on the sign-in page of the product.": "Of mensen deze organisatie vinden op de aanmeldpagina van het product.",
   "List this organization in the directory": "Deze organisatie in de gids tonen",
-  "Otherwise people reach it only by typing its name or by its own address.": "Anders komt men er alleen door de naam te typen of via het eigen adres."
+  "Otherwise people reach it only by typing its name or by its own address.": "Anders komt men er alleen door de naam te typen of via het eigen adres.",
+  "West": "West",
+  "South": "Zuid",
+  "East": "Oost",
+  "North": "Noord",
+  "Search…": "Zoeken…"
 }

@@ -2475,5 +2475,10 @@
   "Sign-in page": "صفحة تسجيل الدخول",
   "Whether people find this organization on the sign-in page of the product.": "ما إذا كان الناس يجدون هذه المؤسسة في صفحة تسجيل الدخول للمنتج.",
   "List this organization in the directory": "إدراج هذه المؤسسة في الدليل",
-  "Otherwise people reach it only by typing its name or by its own address.": "وإلا فلا يصل إليها الناس إلا بكتابة اسمها أو عبر عنوانها الخاص."
+  "Otherwise people reach it only by typing its name or by its own address.": "وإلا فلا يصل إليها الناس إلا بكتابة اسمها أو عبر عنوانها الخاص.",
+  "West": "غرب",
+  "South": "جنوب",
+  "East": "شرق",
+  "North": "شمال",
+  "Search…": "بحث…"
 }

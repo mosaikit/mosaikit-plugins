@@ -2475,5 +2475,10 @@
   "Sign-in page": "Página de início de sessão",
   "Whether people find this organization on the sign-in page of the product.": "Se as pessoas encontram esta organização na página de início de sessão do produto.",
   "List this organization in the directory": "Listar esta organização no diretório",
-  "Otherwise people reach it only by typing its name or by its own address.": "Caso contrário, só se chega a ela digitando o nome ou pelo endereço próprio."
+  "Otherwise people reach it only by typing its name or by its own address.": "Caso contrário, só se chega a ela digitando o nome ou pelo endereço próprio.",
+  "West": "Oeste",
+  "South": "Sul",
+  "East": "Leste",
+  "North": "Norte",
+  "Search…": "Pesquisar…"
 }

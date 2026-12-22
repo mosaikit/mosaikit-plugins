@@ -2475,5 +2475,10 @@
   "Sign-in page": "Страница входа",
   "Whether people find this organization on the sign-in page of the product.": "Находят ли люди эту организацию на странице входа продукта.",
   "List this organization in the directory": "Показывать эту организацию в каталоге",
-  "Otherwise people reach it only by typing its name or by its own address.": "Иначе попасть в неё можно, только набрав название или по её собственному адресу."
+  "Otherwise people reach it only by typing its name or by its own address.": "Иначе попасть в неё можно, только набрав название или по её собственному адресу.",
+  "West": "Запад",
+  "South": "Юг",
+  "East": "Восток",
+  "North": "Север",
+  "Search…": "Поиск…"
 }

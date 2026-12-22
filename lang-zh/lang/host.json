@@ -2475,5 +2475,10 @@
   "Sign-in page": "登录页面",
   "Whether people find this organization on the sign-in page of the product.": "人们是否能在产品的登录页面找到该组织。",
   "List this organization in the directory": "在目录中列出该组织",
-  "Otherwise people reach it only by typing its name or by its own address.": "否则人们只能通过输入名称或其专属地址进入。"
+  "Otherwise people reach it only by typing its name or by its own address.": "否则人们只能通过输入名称或其专属地址进入。",
+  "West": "西",
+  "South": "南",
+  "East": "东",
+  "North": "北",
+  "Search…": "搜索…"
 }
