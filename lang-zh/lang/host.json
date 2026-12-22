@@ -2503,5 +2503,6 @@
   "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "在地图上拖动以绘制区域，拖动矩形可移动它，拖动角点可调整大小。",
   "Go to the item": "转到该项",
   "No details yet": "暂无详细信息",
-  "This item has no description, keywords or area yet.": "该项尚无描述、关键词或区域。"
+  "This item has no description, keywords or area yet.": "该项尚无描述、关键词或区域。",
+  "Edit metadata": "编辑元数据"
 }

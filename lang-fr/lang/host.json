@@ -2503,5 +2503,6 @@
   "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "Faites glisser sur la carte pour dessiner la zone, faites glisser le rectangle pour le déplacer ou un coin pour le redimensionner .",
   "Go to the item": "Aller à l'élément",
   "No details yet": "Pas encore de détails",
-  "This item has no description, keywords or area yet.": "Cet élément n'a pas encore de description, de mots-clés ni de zone."
+  "This item has no description, keywords or area yet.": "Cet élément n'a pas encore de description, de mots-clés ni de zone.",
+  "Edit metadata": "Modifier les métadonnées"
 }

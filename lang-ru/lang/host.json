@@ -2503,5 +2503,6 @@
   "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "Перетащите по карте, чтобы нарисовать область, перетащите прямоугольник, чтобы переместить его, или угол, чтобы изменить размер.",
   "Go to the item": "Перейти к элементу",
   "No details yet": "Пока нет подробностей",
-  "This item has no description, keywords or area yet.": "У этого элемента пока нет описания, ключевых слов и области."
+  "This item has no description, keywords or area yet.": "У этого элемента пока нет описания, ключевых слов и области.",
+  "Edit metadata": "Изменить метаданные"
 }
