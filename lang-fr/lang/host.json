@@ -2480,5 +2480,16 @@
   "South": "Sud",
   "East": "Est",
   "North": "Nord",
-  "Search…": "Rechercher…"
+  "Search…": "Rechercher…",
+  "Metadata": "Métadonnées",
+  "Keywords": "Mots-clés",
+  "Contact name": "Nom du contact",
+  "Contact email": "E-mail du contact",
+  "Contact web page": "Page web du contact",
+  "Area": "Zone",
+  "Fields of the app": "Champs de l’app",
+  "Public version {n}": "Version publique {n}",
+  "Metadata saved": "Métadonnées enregistrées",
+  "Words separated by commas": "Mots séparés par des virgules",
+  "Nothing to show yet.": "Rien à afficher pour l’instant."
 }

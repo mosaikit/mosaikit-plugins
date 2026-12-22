@@ -2480,5 +2480,16 @@
   "South": "Sur",
   "East": "Este",
   "North": "Norte",
-  "Search…": "Buscar…"
+  "Search…": "Buscar…",
+  "Metadata": "Metadatos",
+  "Keywords": "Palabras clave",
+  "Contact name": "Nombre del contacto",
+  "Contact email": "Correo del contacto",
+  "Contact web page": "Página web del contacto",
+  "Area": "Área",
+  "Fields of the app": "Campos de la app",
+  "Public version {n}": "Versión pública {n}",
+  "Metadata saved": "Metadatos guardados",
+  "Words separated by commas": "Palabras separadas por comas",
+  "Nothing to show yet.": "Aún no hay nada que mostrar."
 }

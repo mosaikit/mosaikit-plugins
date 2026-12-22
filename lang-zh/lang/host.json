@@ -2480,5 +2480,16 @@
   "South": "南",
   "East": "东",
   "North": "北",
-  "Search…": "搜索…"
+  "Search…": "搜索…",
+  "Metadata": "元数据",
+  "Keywords": "关键词",
+  "Contact name": "联系人姓名",
+  "Contact email": "联系人邮箱",
+  "Contact web page": "联系人网页",
+  "Area": "区域",
+  "Fields of the app": "应用字段",
+  "Public version {n}": "公开版本 {n}",
+  "Metadata saved": "元数据已保存",
+  "Words separated by commas": "以逗号分隔的词",
+  "Nothing to show yet.": "暂无内容可显示。"
 }
