@@ -2501,5 +2501,7 @@
   "Map of the area": "Mapa da área",
   "Drag to move the map, wheel to zoom.": "Arraste para mover o mapa, roda para ampliar.",
   "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "Arraste no mapa para desenhar a área, arraste o retângulo para movê-lo ou um canto para redimensioná-lo.",
-  "Go to the item": "Ir para o item"
+  "Go to the item": "Ir para o item",
+  "No details yet": "Ainda sem detalhes",
+  "This item has no description, keywords or area yet.": "Este item ainda não tem descrição, palavras-chave nem área."
 }

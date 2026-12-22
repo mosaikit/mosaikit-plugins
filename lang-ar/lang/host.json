@@ -2501,5 +2501,7 @@
   "Map of the area": "خريطة المنطقة",
   "Drag to move the map, wheel to zoom.": "اسحب لتحريك الخريطة، العجلة للتكبير.",
   "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "اسحب على الخريطة لرسم المنطقة، واسحب المستطيل لتحريكه أو إحدى زواياه لتغيير حجمه؛ وتتبعه الأرقام أدناه.",
-  "Go to the item": "الانتقال إلى العنصر"
+  "Go to the item": "الانتقال إلى العنصر",
+  "No details yet": "لا توجد تفاصيل بعد",
+  "This item has no description, keywords or area yet.": "لا يحتوي هذا العنصر بعد على وصف أو كلمات مفتاحية أو منطقة."
 }
