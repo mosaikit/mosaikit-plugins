@@ -2467,5 +2467,13 @@
   "Approved by {name}.": "وافق عليه {name}.",
   "Waiting for a reviewer.": "بانتظار مراجع.",
   "Changed since it was approved: waiting for a reviewer; stays public meanwhile.": "تم تغييره بعد الموافقة: بانتظار مراجع؛ ويبقى عامًا في الأثناء.",
-  "{n} waiting": "{n} بالانتظار"
+  "{n} waiting": "{n} بالانتظار",
+  "Organization": "المؤسسة",
+  "Name or address of your organization": "اسم مؤسستك أو عنوانها",
+  "Continue": "متابعة",
+  "Organization not found. Check the name or the address you were given.": "لم يتم العثور على المؤسسة. تحقق من الاسم أو العنوان الذي أُعطي لك.",
+  "Sign-in page": "صفحة تسجيل الدخول",
+  "Whether people find this organization on the sign-in page of the product.": "ما إذا كان الناس يجدون هذه المؤسسة في صفحة تسجيل الدخول للمنتج.",
+  "List this organization in the directory": "إدراج هذه المؤسسة في الدليل",
+  "Otherwise people reach it only by typing its name or by its own address.": "وإلا فلا يصل إليها الناس إلا بكتابة اسمها أو عبر عنوانها الخاص."
 }
