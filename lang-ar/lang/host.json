@@ -2491,5 +2491,14 @@
   "Public version {n}": "النسخة العامة {n}",
   "Metadata saved": "تم حفظ البيانات الوصفية",
   "Words separated by commas": "كلمات مفصولة بفواصل",
-  "Nothing to show yet.": "لا شيء لعرضه بعد."
+  "Nothing to show yet.": "لا شيء لعرضه بعد.",
+  "Draw area": "رسم المنطقة",
+  "Move map": "تحريك الخريطة",
+  "Zoom in": "تكبير",
+  "Zoom out": "تصغير",
+  "Show the whole world": "عرض العالم كله",
+  "Clear area": "مسح المنطقة",
+  "Map of the area": "خريطة المنطقة",
+  "Drag to move the map, wheel to zoom.": "اسحب لتحريك الخريطة، العجلة للتكبير.",
+  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "اختر «رسم المنطقة» واسحب مستطيلًا على الخريطة؛ تتبعه الأرقام أدناه."
 }

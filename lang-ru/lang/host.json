@@ -2491,5 +2491,14 @@
   "Public version {n}": "Публичная версия {n}",
   "Metadata saved": "Метаданные сохранены",
   "Words separated by commas": "Слова через запятую",
-  "Nothing to show yet.": "Пока нечего показывать."
+  "Nothing to show yet.": "Пока нечего показывать.",
+  "Draw area": "Нарисовать область",
+  "Move map": "Двигать карту",
+  "Zoom in": "Увеличить",
+  "Zoom out": "Уменьшить",
+  "Show the whole world": "Показать весь мир",
+  "Clear area": "Очистить область",
+  "Map of the area": "Карта области",
+  "Drag to move the map, wheel to zoom.": "Перетаскивайте карту, колесо — масштаб.",
+  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "Выберите «Нарисовать область» и протяните прямоугольник на карте; числа ниже обновятся."
 }

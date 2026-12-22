@@ -2491,5 +2491,14 @@
   "Public version {n}": "Openbare versie {n}",
   "Metadata saved": "Metadata opgeslagen",
   "Words separated by commas": "Woorden gescheiden door komma’s",
-  "Nothing to show yet.": "Nog niets te tonen."
+  "Nothing to show yet.": "Nog niets te tonen.",
+  "Draw area": "Gebied tekenen",
+  "Move map": "Kaart verplaatsen",
+  "Zoom in": "Inzoomen",
+  "Zoom out": "Uitzoomen",
+  "Show the whole world": "Hele wereld tonen",
+  "Clear area": "Gebied wissen",
+  "Map of the area": "Kaart van het gebied",
+  "Drag to move the map, wheel to zoom.": "Sleep om de kaart te verplaatsen, wiel om te zoomen.",
+  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "Kies ‘Gebied tekenen’ en sleep een rechthoek op de kaart; de getallen eronder volgen."
 }

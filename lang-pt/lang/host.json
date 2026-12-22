@@ -2491,5 +2491,14 @@
   "Public version {n}": "Versão pública {n}",
   "Metadata saved": "Metadados guardados",
   "Words separated by commas": "Palavras separadas por vírgulas",
-  "Nothing to show yet.": "Ainda nada para mostrar."
+  "Nothing to show yet.": "Ainda nada para mostrar.",
+  "Draw area": "Desenhar área",
+  "Move map": "Mover o mapa",
+  "Zoom in": "Aumentar",
+  "Zoom out": "Diminuir",
+  "Show the whole world": "Mostrar o mundo todo",
+  "Clear area": "Limpar a área",
+  "Map of the area": "Mapa da área",
+  "Drag to move the map, wheel to zoom.": "Arraste para mover o mapa, roda para ampliar.",
+  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "Escolha «Desenhar área» e arraste um retângulo no mapa; os números abaixo acompanham."
 }

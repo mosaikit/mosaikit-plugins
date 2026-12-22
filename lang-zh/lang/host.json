@@ -2491,5 +2491,14 @@
   "Public version {n}": "公开版本 {n}",
   "Metadata saved": "元数据已保存",
   "Words separated by commas": "以逗号分隔的词",
-  "Nothing to show yet.": "暂无内容可显示。"
+  "Nothing to show yet.": "暂无内容可显示。",
+  "Draw area": "绘制区域",
+  "Move map": "移动地图",
+  "Zoom in": "放大",
+  "Zoom out": "缩小",
+  "Show the whole world": "显示整个世界",
+  "Clear area": "清除区域",
+  "Map of the area": "区域地图",
+  "Drag to move the map, wheel to zoom.": "拖动移动地图，滚轮缩放。",
+  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "选择“绘制区域”，在地图上拖出矩形；下面的数字会随之更新。"
 }
