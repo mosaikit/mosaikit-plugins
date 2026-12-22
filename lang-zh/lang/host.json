@@ -2500,5 +2500,5 @@
   "Clear area": "清除区域",
   "Map of the area": "区域地图",
   "Drag to move the map, wheel to zoom.": "拖动移动地图，滚轮缩放。",
-  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "选择“绘制区域”，在地图上拖出矩形；下面的数字会随之更新。"
+  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it; the numbers below follow.": "在地图上拖动以绘制区域，拖动矩形可移动它，拖动角点可调整大小；下方数字随之变化。"
 }
