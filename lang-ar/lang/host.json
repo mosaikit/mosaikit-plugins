@@ -2500,5 +2500,5 @@
   "Clear area": "مسح المنطقة",
   "Map of the area": "خريطة المنطقة",
   "Drag to move the map, wheel to zoom.": "اسحب لتحريك الخريطة، العجلة للتكبير.",
-  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it; the numbers below follow.": "اسحب على الخريطة لرسم المنطقة، واسحب المستطيل لتحريكه أو إحدى زواياه لتغيير حجمه؛ وتتبعه الأرقام أدناه."
+  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "اسحب على الخريطة لرسم المنطقة، واسحب المستطيل لتحريكه أو إحدى زواياه لتغيير حجمه؛ وتتبعه الأرقام أدناه."
 }
