@@ -2504,5 +2504,21 @@
   "Go to the item": "Aller à l'élément",
   "No details yet": "Pas encore de détails",
   "This item has no description, keywords or area yet.": "Cet élément n'a pas encore de description, de mots-clés ni de zone.",
-  "Edit metadata": "Modifier les métadonnées"
+  "Edit metadata": "Modifier les métadonnées",
+  "Service keys": "Clés de service",
+  "A key lets a machine read the public feed of this organization and receive an event when something is published or withdrawn.": "Une clé permet à une machine de lire le flux public de cette organisation et de recevoir un événement quand quelque chose est publié ou retiré.",
+  "No service keys yet.": "Pas encore de clés de service.",
+  "No webhook": "Pas de webhook",
+  "Last used {when}": "Dernier usage {when}",
+  "Never used": "Jamais utilisée",
+  "Revoke the key {name}": "Révoquer la clé {name}",
+  "Revoke the key {name}? The machine that uses it loses access at once.": "Révoquer la clé {name} ? La machine qui l'utilise perd l'accès immédiatement.",
+  "Key revoked": "Clé révoquée",
+  "Make a service key": "Créer une clé de service",
+  "Your service key": "Votre clé de service",
+  "Copy it now: it is not shown again.": "Copiez-la maintenant : elle ne sera plus affichée.",
+  "The webhook receives the events, signed, at the address you give.": "Le webhook reçoit les événements, signés, à l'adresse indiquée.",
+  "For example: catalog service": "Par exemple : service de catalogue",
+  "Webhook address (optional)": "Adresse du webhook (facultatif)",
+  "Make": "Créer"
 }

@@ -2504,5 +2504,21 @@
   "Go to the item": "转到该项",
   "No details yet": "暂无详细信息",
   "This item has no description, keywords or area yet.": "该项尚无描述、关键词或区域。",
-  "Edit metadata": "编辑元数据"
+  "Edit metadata": "编辑元数据",
+  "Service keys": "服务密钥",
+  "A key lets a machine read the public feed of this organization and receive an event when something is published or withdrawn.": "密钥让机器可以读取本组织的公开订阅源，并在有内容发布或撤回时收到事件。",
+  "No service keys yet.": "暂无服务密钥。",
+  "No webhook": "无 webhook",
+  "Last used {when}": "上次使用 {when}",
+  "Never used": "从未使用",
+  "Revoke the key {name}": "撤销密钥 {name}",
+  "Revoke the key {name}? The machine that uses it loses access at once.": "撤销密钥 {name}？使用它的机器将立即失去访问权限。",
+  "Key revoked": "密钥已撤销",
+  "Make a service key": "创建服务密钥",
+  "Your service key": "您的服务密钥",
+  "Copy it now: it is not shown again.": "请立即复制：之后不会再显示。",
+  "The webhook receives the events, signed, at the address you give.": "webhook 会在您指定的地址收到带签名的事件。",
+  "For example: catalog service": "例如：目录服务",
+  "Webhook address (optional)": "webhook 地址（可选）",
+  "Make": "创建"
 }
