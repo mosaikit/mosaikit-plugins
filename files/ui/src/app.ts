@@ -293,6 +293,8 @@ export class FileManager {
 
   private get canCreate(): boolean {
     if (this.place !== 'files') return false
+    // a visitor who is not signed in only has `use`: nothing to create
+    if (!this.msk.can('create')) return false
     return atLeast(this.listing?.my_level ?? (this.parent === null ? 'write' : undefined), 'write')
   }
 

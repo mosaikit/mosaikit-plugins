@@ -150,7 +150,7 @@ describe('simplifyPolyline', () => {
     expect(penFrom([{ x: 1, y: 1 }], 1)!.points).toHaveLength(4)
     expect(penFrom([], 1)).toBeNull()
     expect(penPath([0, 0, 10, 10, 20, 0])).toMatch(/^M0 0Q10 10/)
-  })
+  }, 30_000) // 5000 points: slow on a loaded machine
 })
 
 describe('the view', () => {

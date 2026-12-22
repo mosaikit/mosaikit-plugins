@@ -1,6 +1,6 @@
 id = "com.mosaikit.maps"
 name = "Maps"
-version = "0.10.0"
+version = "0.11.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "map"
@@ -8,12 +8,14 @@ icon_image = "icon.webp"
 description = "Catalog of GeoLibre maps: configuration saved in the .geolibre.json project"
 author = "Mosaikit"
 license = "MIT"
+# works for people who are not signed in, read only (see Public access in the Mosaikit architecture)
+public_read = true
 details = "A catalog of maps built with GeoLibre. Each map keeps its configuration (layers, styles, view) in a .geolibre.json project that you can open, edit and share.\n\nShare a map with colleagues and groups, or keep it private while you work on it."
 screenshots = ["catalog.webp", "map.webp"]
 homepage = "https://example.org/mosaikit/plugins/maps"
 
 [requires]
-mosaikit = ">=1.0, <2"
+mosaikit = ">=1.6, <2"
 api = 1
 
 [contribution]

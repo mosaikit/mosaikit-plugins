@@ -1,6 +1,6 @@
 id = "com.mosaikit.tasks"
 name = "Tasks"
-version = "0.9.0"
+version = "0.10.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "square-check-big"
@@ -8,12 +8,14 @@ icon_image = "icon.webp"
 description = "Tasks with due date, priority, labels, projects, checklists and repetition, assigned by sharing them"
 author = "Mosaikit"
 license = "MIT"
+# works for people who are not signed in, read only (see Public access in the Mosaikit architecture)
+public_read = true
 details = "Keep a list of things to do, each with a due date and a priority.\n\nAssign a task by sharing it: the person who receives it finds it in their own list. Mark it done when it is finished; done tasks stay visible until you tidy them up.\n\nTasks are items of the platform: they have their own sharing level, a place in the search and in the trash."
 screenshots = ["list.webp", "task.webp"]
 homepage = "https://example.org/mosaikit/plugins/tasks"
 
 [requires]
-mosaikit = ">=1.0, <2"
+mosaikit = ">=1.6, <2"
 api = 1
 
 [contribution]
@@ -30,8 +32,8 @@ done_field = "done"
 fields = [
   { key = "title", label = "Title", kind = "text", required = true },
   { key = "due", label = "Due", kind = "date" },
-  { key = "priority", label = "Priority", kind = "choice", options = ["low", "medium", "high"] },
-  { key = "done", label = "Done", kind = "bool" },
+  { key = "priority", label = "Priority", kind = "choice", options = ["low", "medium", "high"], filter = true },
+  { key = "done", label = "Done", kind = "bool", filter = true },
   { key = "project", label = "Project", kind = "text" },
   { key = "repeat", label = "Repeat", kind = "choice", options = ["none", "daily", "weekly", "monthly"] },
   { key = "labels", label = "Labels", kind = "text", hidden = true },

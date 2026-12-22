@@ -1,6 +1,6 @@
 id = "com.mosaikit.announcements"
 name = "Announcements"
-version = "0.4.0"
+version = "0.5.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "megaphone"
@@ -8,12 +8,14 @@ icon_image = "icon.webp"
 description = "A notice board: publish notices with a level and a period, and see who confirmed they read them"
 author = "Mosaikit"
 license = "MIT"
+# works for people who are not signed in, read only (see Public access in the Mosaikit architecture)
+public_read = true
 details = "Publish a notice for the people it is shared with: a title, a text in Markdown, a level (information, important or urgent) and the period it is valid. Urgent and pinned notices stay at the top.\n\nWhen a notice asks for confirmation, each reader confirms with one click and the author sees who did and when.\n\nA notice is an item of the platform: share it with people or groups (read to follow it, write to edit it) and everything you already know about sharing, search and the trash applies."
 screenshots = ["board.webp", "notice.webp"]
 homepage = "https://example.org/mosaikit/plugins/announcements"
 
 [requires]
-mosaikit = ">=1.0, <2"
+mosaikit = ">=1.6, <2"
 api = 1
 
 [contribution]
@@ -27,7 +29,7 @@ title_field = "title"
 fields = [
   { key = "title", label = "Title", kind = "text", required = true },
   { key = "body", label = "Text", kind = "text", multiline = true },
-  { key = "level", label = "Level", kind = "choice", options = ["info", "important", "urgent"] },
+  { key = "level", label = "Level", kind = "choice", options = ["info", "important", "urgent"], filter = true },
   { key = "starts_on", label = "Valid from", kind = "date" },
   { key = "ends_on", label = "Valid until", kind = "date" },
   { key = "pinned", label = "Pinned", kind = "bool" },
