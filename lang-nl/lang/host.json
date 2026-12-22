@@ -2480,5 +2480,16 @@
   "South": "Zuid",
   "East": "Oost",
   "North": "Noord",
-  "Search…": "Zoeken…"
+  "Search…": "Zoeken…",
+  "Metadata": "Metadata",
+  "Keywords": "Trefwoorden",
+  "Contact name": "Naam contactpersoon",
+  "Contact email": "E-mail contactpersoon",
+  "Contact web page": "Webpagina contactpersoon",
+  "Area": "Gebied",
+  "Fields of the app": "Velden van de app",
+  "Public version {n}": "Openbare versie {n}",
+  "Metadata saved": "Metadata opgeslagen",
+  "Words separated by commas": "Woorden gescheiden door komma’s",
+  "Nothing to show yet.": "Nog niets te tonen."
 }

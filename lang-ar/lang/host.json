@@ -2480,5 +2480,16 @@
   "South": "جنوب",
   "East": "شرق",
   "North": "شمال",
-  "Search…": "بحث…"
+  "Search…": "بحث…",
+  "Metadata": "البيانات الوصفية",
+  "Keywords": "الكلمات المفتاحية",
+  "Contact name": "اسم جهة الاتصال",
+  "Contact email": "البريد الإلكتروني لجهة الاتصال",
+  "Contact web page": "صفحة الويب لجهة الاتصال",
+  "Area": "المنطقة",
+  "Fields of the app": "حقول التطبيق",
+  "Public version {n}": "النسخة العامة {n}",
+  "Metadata saved": "تم حفظ البيانات الوصفية",
+  "Words separated by commas": "كلمات مفصولة بفواصل",
+  "Nothing to show yet.": "لا شيء لعرضه بعد."
 }

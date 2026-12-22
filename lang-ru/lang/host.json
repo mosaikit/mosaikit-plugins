@@ -2480,5 +2480,16 @@
   "South": "Юг",
   "East": "Восток",
   "North": "Север",
-  "Search…": "Поиск…"
+  "Search…": "Поиск…",
+  "Metadata": "Метаданные",
+  "Keywords": "Ключевые слова",
+  "Contact name": "Имя контакта",
+  "Contact email": "Эл. почта контакта",
+  "Contact web page": "Веб-страница контакта",
+  "Area": "Область",
+  "Fields of the app": "Поля приложения",
+  "Public version {n}": "Публичная версия {n}",
+  "Metadata saved": "Метаданные сохранены",
+  "Words separated by commas": "Слова через запятую",
+  "Nothing to show yet.": "Пока нечего показывать."
 }
