@@ -2500,5 +2500,6 @@
   "Clear area": "Effacer la zone",
   "Map of the area": "Carte de la zone",
   "Drag to move the map, wheel to zoom.": "Faites glisser pour déplacer la carte, molette pour zoomer.",
-  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "Faites glisser sur la carte pour dessiner la zone, faites glisser le rectangle pour le déplacer ou un coin pour le redimensionner ."
+  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it.": "Faites glisser sur la carte pour dessiner la zone, faites glisser le rectangle pour le déplacer ou un coin pour le redimensionner .",
+  "Go to the item": "Aller à l'élément"
 }
