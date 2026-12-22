@@ -2500,5 +2500,5 @@
   "Clear area": "Borrar el área",
   "Map of the area": "Mapa del área",
   "Drag to move the map, wheel to zoom.": "Arrastra para mover el mapa, rueda para acercar.",
-  "Choose \"Draw area\" and drag a rectangle on the map; the numbers below follow.": "Elige «Dibujar área» y arrastra un rectángulo sobre el mapa; los números de abajo lo siguen."
+  "Drag on the map to draw the area, drag the rectangle to move it or a corner to resize it; the numbers below follow.": "Arrastra sobre el mapa para dibujar el área, arrastra el rectángulo para moverlo o una esquina para cambiar su tamaño; los números de abajo lo siguen."
 }
