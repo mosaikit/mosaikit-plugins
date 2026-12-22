@@ -2504,5 +2504,21 @@
   "Go to the item": "الانتقال إلى العنصر",
   "No details yet": "لا توجد تفاصيل بعد",
   "This item has no description, keywords or area yet.": "لا يحتوي هذا العنصر بعد على وصف أو كلمات مفتاحية أو منطقة.",
-  "Edit metadata": "تحرير البيانات الوصفية"
+  "Edit metadata": "تحرير البيانات الوصفية",
+  "Service keys": "مفاتيح الخدمة",
+  "A key lets a machine read the public feed of this organization and receive an event when something is published or withdrawn.": "يتيح المفتاح لآلة قراءة التغذية العامة لهذه المؤسسة وتلقي حدث عند نشر شيء ما أو سحبه.",
+  "No service keys yet.": "لا توجد مفاتيح خدمة بعد.",
+  "No webhook": "بدون webhook",
+  "Last used {when}": "آخر استخدام {when}",
+  "Never used": "لم يُستخدم قط",
+  "Revoke the key {name}": "إلغاء المفتاح {name}",
+  "Revoke the key {name}? The machine that uses it loses access at once.": "هل تريد إلغاء المفتاح {name}؟ ستفقد الآلة التي تستخدمه الوصول فورًا.",
+  "Key revoked": "تم إلغاء المفتاح",
+  "Make a service key": "إنشاء مفتاح خدمة",
+  "Your service key": "مفتاح الخدمة الخاص بك",
+  "Copy it now: it is not shown again.": "انسخه الآن: لن يظهر مرة أخرى.",
+  "The webhook receives the events, signed, at the address you give.": "يتلقى webhook الأحداث الموقّعة على العنوان الذي تحدده.",
+  "For example: catalog service": "مثال: خدمة الفهرس",
+  "Webhook address (optional)": "عنوان webhook (اختياري)",
+  "Make": "إنشاء"
 }

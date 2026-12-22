@@ -2504,5 +2504,21 @@
   "Go to the item": "Перейти к элементу",
   "No details yet": "Пока нет подробностей",
   "This item has no description, keywords or area yet.": "У этого элемента пока нет описания, ключевых слов и области.",
-  "Edit metadata": "Изменить метаданные"
+  "Edit metadata": "Изменить метаданные",
+  "Service keys": "Сервисные ключи",
+  "A key lets a machine read the public feed of this organization and receive an event when something is published or withdrawn.": "Ключ позволяет машине читать публичную ленту этой организации и получать событие, когда что-то публикуется или снимается с публикации.",
+  "No service keys yet.": "Сервисных ключей пока нет.",
+  "No webhook": "Без вебхука",
+  "Last used {when}": "Последнее использование {when}",
+  "Never used": "Не использовался",
+  "Revoke the key {name}": "Отозвать ключ {name}",
+  "Revoke the key {name}? The machine that uses it loses access at once.": "Отозвать ключ {name}? Машина, которая его использует, сразу потеряет доступ.",
+  "Key revoked": "Ключ отозван",
+  "Make a service key": "Создать сервисный ключ",
+  "Your service key": "Ваш сервисный ключ",
+  "Copy it now: it is not shown again.": "Скопируйте сейчас: повторно он показан не будет.",
+  "The webhook receives the events, signed, at the address you give.": "Вебхук получает подписанные события по указанному адресу.",
+  "For example: catalog service": "Например: сервис каталога",
+  "Webhook address (optional)": "Адрес вебхука (необязательно)",
+  "Make": "Создать"
 }

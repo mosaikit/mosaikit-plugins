@@ -2504,5 +2504,21 @@
   "Go to the item": "Naar het item",
   "No details yet": "Nog geen details",
   "This item has no description, keywords or area yet.": "Dit item heeft nog geen beschrijving, trefwoorden of gebied.",
-  "Edit metadata": "Metadata bewerken"
+  "Edit metadata": "Metadata bewerken",
+  "Service keys": "Servicesleutels",
+  "A key lets a machine read the public feed of this organization and receive an event when something is published or withdrawn.": "Met een sleutel kan een machine de openbare feed van deze organisatie lezen en een gebeurtenis ontvangen wanneer iets wordt gepubliceerd of ingetrokken.",
+  "No service keys yet.": "Nog geen servicesleutels.",
+  "No webhook": "Geen webhook",
+  "Last used {when}": "Laatst gebruikt {when}",
+  "Never used": "Nooit gebruikt",
+  "Revoke the key {name}": "Sleutel {name} intrekken",
+  "Revoke the key {name}? The machine that uses it loses access at once.": "Sleutel {name} intrekken? De machine die hem gebruikt verliest direct de toegang.",
+  "Key revoked": "Sleutel ingetrokken",
+  "Make a service key": "Servicesleutel maken",
+  "Your service key": "Uw servicesleutel",
+  "Copy it now: it is not shown again.": "Kopieer hem nu: hij wordt niet opnieuw getoond.",
+  "The webhook receives the events, signed, at the address you give.": "De webhook ontvangt de gebeurtenissen, ondertekend, op het opgegeven adres.",
+  "For example: catalog service": "Bijvoorbeeld: catalogusservice",
+  "Webhook address (optional)": "Webhookadres (optioneel)",
+  "Make": "Maken"
 }
