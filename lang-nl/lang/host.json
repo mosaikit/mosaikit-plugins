@@ -2467,5 +2467,13 @@
   "Approved by {name}.": "Goedgekeurd door {name}.",
   "Waiting for a reviewer.": "Wacht op een beoordelaar.",
   "Changed since it was approved: waiting for a reviewer; stays public meanwhile.": "Gewijzigd sinds de goedkeuring: wacht op een beoordelaar; blijft ondertussen openbaar.",
-  "{n} waiting": "{n} wachtend"
+  "{n} waiting": "{n} wachtend",
+  "Organization": "Organisatie",
+  "Name or address of your organization": "Naam of adres van uw organisatie",
+  "Continue": "Doorgaan",
+  "Organization not found. Check the name or the address you were given.": "Organisatie niet gevonden. Controleer de naam of het adres dat u kreeg.",
+  "Sign-in page": "Aanmeldpagina",
+  "Whether people find this organization on the sign-in page of the product.": "Of mensen deze organisatie vinden op de aanmeldpagina van het product.",
+  "List this organization in the directory": "Deze organisatie in de gids tonen",
+  "Otherwise people reach it only by typing its name or by its own address.": "Anders komt men er alleen door de naam te typen of via het eigen adres."
 }

@@ -2467,5 +2467,13 @@
   "Approved by {name}.": "Одобрено: {name}.",
   "Waiting for a reviewer.": "Ожидает рецензента.",
   "Changed since it was approved: waiting for a reviewer; stays public meanwhile.": "Изменён после одобрения: ожидает рецензента; пока остаётся публичным.",
-  "{n} waiting": "Ожидают: {n}"
+  "{n} waiting": "Ожидают: {n}",
+  "Organization": "Организация",
+  "Name or address of your organization": "Название или адрес вашей организации",
+  "Continue": "Продолжить",
+  "Organization not found. Check the name or the address you were given.": "Организация не найдена. Проверьте название или адрес, который вам дали.",
+  "Sign-in page": "Страница входа",
+  "Whether people find this organization on the sign-in page of the product.": "Находят ли люди эту организацию на странице входа продукта.",
+  "List this organization in the directory": "Показывать эту организацию в каталоге",
+  "Otherwise people reach it only by typing its name or by its own address.": "Иначе попасть в неё можно, только набрав название или по её собственному адресу."
 }

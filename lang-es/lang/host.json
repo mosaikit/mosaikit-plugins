@@ -2467,5 +2467,13 @@
   "Approved by {name}.": "Aprobado por {name}.",
   "Waiting for a reviewer.": "A la espera de un revisor.",
   "Changed since it was approved: waiting for a reviewer; stays public meanwhile.": "Modificado desde su aprobación: a la espera de un revisor; mientras tanto sigue público.",
-  "{n} waiting": "{n} en espera"
+  "{n} waiting": "{n} en espera",
+  "Organization": "Organización",
+  "Name or address of your organization": "Nombre o dirección de tu organización",
+  "Continue": "Continuar",
+  "Organization not found. Check the name or the address you were given.": "Organización no encontrada. Comprueba el nombre o la dirección que te dieron.",
+  "Sign-in page": "Página de acceso",
+  "Whether people find this organization on the sign-in page of the product.": "Si las personas encuentran esta organización en la página de acceso del producto.",
+  "List this organization in the directory": "Mostrar esta organización en el directorio",
+  "Otherwise people reach it only by typing its name or by its own address.": "Si no, solo se llega escribiendo su nombre o con su propia dirección."
 }
