@@ -23,6 +23,7 @@
 /* quick add */
 .tq { display: flex; align-items: center; gap: 8px; flex: 1; min-width: min(100%, 280px); max-width: 720px; padding: 4px 4px 4px 12px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--panel); transition: border-color var(--dur-1), box-shadow var(--dur-1); }
 .tq:focus-within { border-color: var(--acc); box-shadow: 0 0 0 3px var(--acc-soft); }
+.tq[hidden] { display: none; }
 .tq-plus { color: var(--acc); font-weight: 700; }
 .tq .tq-input { flex: 1; min-width: 0; border: 0; background: none; box-shadow: none; padding: 8px 4px; }
 .tq .tq-input:focus { box-shadow: none; }

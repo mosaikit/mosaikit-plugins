@@ -115,6 +115,7 @@ function mount(msk: Msk) {
 
   const filter = h('input', { type: 'search', class: 'msk-filter', placeholder: t('Filter…'), 'aria-label': t('Filter the maps') })
   const btnNew = h('button', { type: 'button', class: 'msk-btn' }, t('＋ New map'))
+  btnNew.hidden = !msk.can('create')
   const rowcount = h('span', { class: 'msk-count' })
   const grid = gridTable<Row>({
     label: t('Maps'),

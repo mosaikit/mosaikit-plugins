@@ -189,6 +189,7 @@ function mount(msk: Msk) {
 
   const filter = h('input', { type: 'search', class: 'msk-filter', placeholder: t('Filter…'), 'aria-label': t('Filter the sites') })
   const btnNew = h('button', { type: 'button', class: 'msk-btn' }, t('＋ New site'))
+  btnNew.hidden = !msk.can('create')
   const btnCards = h('button', { type: 'button', class: 'msk-btn ghost', 'aria-label': t('Cards'), title: t('Cards') }, '▦')
   const btnTable = h('button', { type: 'button', class: 'msk-btn ghost', 'aria-label': t('List'), title: t('List') }, '☰')
   const layoutSwitch = h('span', { class: 'layoutswitch', role: 'group', 'aria-label': t('View') }, btnCards, btnTable)

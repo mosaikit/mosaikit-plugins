@@ -1,6 +1,6 @@
 id = "com.mosaikit.files"
 name = "Documents"
-version = "0.10.1"
+version = "0.11.0"
 kind = "app"
 # icon of the shell (Lucide); contribution.icon stays for older hosts
 icon = "folder"
@@ -8,12 +8,14 @@ icon_image = "icon.webp"
 description = "Shareable files and folders, with preview, zip and public links"
 author = "Mosaikit"
 license = "MIT"
+# works for people who are not signed in, read only (see Public access in the Mosaikit architecture)
+public_read = true
 details = "Store files and folders, preview them in the browser, download a folder as a zip archive and share them.\n\nEvery file has its own sharing level and can be opened to anyone with a public link. Files count against the quota of the tenant."
 screenshots = ["files.webp", "preview.webp"]
 homepage = "https://example.org/mosaikit/plugins/files"
 
 [requires]
-mosaikit = ">=1.1.1, <2"
+mosaikit = ">=1.6, <2"
 api = 1
 
 [contribution]
