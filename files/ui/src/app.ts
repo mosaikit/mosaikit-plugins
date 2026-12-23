@@ -882,7 +882,7 @@ export class FileManager {
     let landedPublic = false
     const errs = await this.seq(items, async (e) => {
       const r = await (mode === 'move' ? this.msk.files.move(e.id, dest) : this.msk.files.copy(e.id, dest))
-      if (r?.becomes_public) landedPublic = true
+      if ((r as { becomes_public?: boolean } | undefined)?.becomes_public) landedPublic = true
     })
     const DONE = {
       move: { one: ['“{name}” moved here', '“{name}” moved to “{dest}”'], many: ['{n} items moved here', '{n} items moved to “{dest}”'] },
@@ -1006,7 +1006,7 @@ export class FileManager {
               })
             : await this.msk.files.upload(j.file, j.name, dest, j.replace)
         uploaded.push(e.id)
-        if (e.becomes_public) landedPublic = true
+        if ((e as { becomes_public?: boolean }).becomes_public) landedPublic = true
       } finally {
         done += j.file.size
         const p = Math.round((done / total) * 100)
