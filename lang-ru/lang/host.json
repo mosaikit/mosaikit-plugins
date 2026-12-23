@@ -2601,5 +2601,6 @@
   "Filled": "Заливка",
   "Outline": "Контур",
   "Title": "Заголовок",
-  "Add a card": "Добавить карточку"
+  "Add a card": "Добавить карточку",
+  "This folder is a website: it has an index.html. Share it with a public link to publish it as a site.": "Эта папка — веб-сайт: в ней есть index.html. Поделитесь ею по публичной ссылке, чтобы опубликовать её как сайт."
 }

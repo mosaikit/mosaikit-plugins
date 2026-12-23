@@ -2601,5 +2601,6 @@
   "Filled": "Plein",
   "Outline": "Contour",
   "Title": "Titre",
-  "Add a card": "Ajouter une carte"
+  "Add a card": "Ajouter une carte",
+  "This folder is a website: it has an index.html. Share it with a public link to publish it as a site.": "Ce dossier est un site web : il contient un index.html. Partagez-le avec un lien public pour le publier comme site."
 }

@@ -2601,5 +2601,6 @@
   "Filled": "实心",
   "Outline": "轮廓",
   "Title": "标题",
-  "Add a card": "添加卡片"
+  "Add a card": "添加卡片",
+  "This folder is a website: it has an index.html. Share it with a public link to publish it as a site.": "此文件夹是一个网站：其中有 index.html。通过公开链接共享它即可将其发布为网站。"
 }
