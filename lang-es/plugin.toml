@@ -1,6 +1,6 @@
 id = "com.mosaikit.lang-es"
 name = "Spanish (Español)"
-version = "0.1.11"
+version = "0.1.12"
 kind = "language"
 icon = "languages"
 author = "Mosaikit"
