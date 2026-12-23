@@ -238,5 +238,6 @@
   "Create the public link": "Создать публичную ссылку",
   "Copy link": "Копировать ссылку",
   "Link copied": "Ссылка скопирована",
-  "Could not copy the link": "Не удалось скопировать ссылку"
+  "Could not copy the link": "Не удалось скопировать ссылку",
+  "It is in a public folder: anyone can see it on the Home": "Он в публичной папке: любой видит его на главной"
 }

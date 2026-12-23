@@ -238,5 +238,6 @@
   "Create the public link": "De openbare link maken",
   "Copy link": "Link kopiëren",
   "Link copied": "Link gekopieerd",
-  "Could not copy the link": "De link kon niet worden gekopieerd"
+  "Could not copy the link": "De link kon niet worden gekopieerd",
+  "It is in a public folder: anyone can see it on the Home": "Het staat in een openbare map: iedereen ziet het op de startpagina"
 }
