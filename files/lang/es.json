@@ -238,5 +238,6 @@
   "Create the public link": "Crear el enlace público",
   "Copy link": "Copiar el enlace",
   "Link copied": "Enlace copiado",
-  "Could not copy the link": "No se pudo copiar el enlace"
+  "Could not copy the link": "No se pudo copiar el enlace",
+  "It is in a public folder: anyone can see it on the Home": "Está en una carpeta pública: cualquiera lo ve en la página de inicio"
 }

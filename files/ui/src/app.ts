@@ -879,13 +879,18 @@ export class FileManager {
 
   private async transfer(items: FileEntry[], dest: string | null, mode: 'move' | 'copy', destName: string) {
     if (!items.length) return
-    const errs = await this.seq(items, (e) => (mode === 'move' ? this.msk.files.move(e.id, dest) : this.msk.files.copy(e.id, dest)))
+    let landedPublic = false
+    const errs = await this.seq(items, async (e) => {
+      const r = await (mode === 'move' ? this.msk.files.move(e.id, dest) : this.msk.files.copy(e.id, dest))
+      if (r?.becomes_public) landedPublic = true
+    })
     const DONE = {
       move: { one: ['“{name}” moved here', '“{name}” moved to “{dest}”'], many: ['{n} items moved here', '{n} items moved to “{dest}”'] },
       copy: { one: ['“{name}” copied here', '“{name}” copied to “{dest}”'], many: ['{n} items copied here', '{n} items copied to “{dest}”'] },
     }
     const done = DONE[mode][items.length === 1 ? 'one' : 'many'][dest === this.parent ? 0 : 1]
     this.report(errs, t(done, { name: items[0].name, n: items.length, dest: destName }))
+    if (landedPublic) this.msk.toast(t('It is in a public folder: anyone can see it on the Home'), true)
     await this.refresh()
   }
 
@@ -983,6 +988,7 @@ export class FileManager {
     let done = 0
     let i = 0
     const uploaded: string[] = []
+    let landedPublic = false
     const errs = await this.seq(jobs, async (j) => {
       i++
       label.textContent = (jobs.length > 1 ? `${i}/${jobs.length} · ` : '') + j.name
@@ -1000,6 +1006,7 @@ export class FileManager {
               })
             : await this.msk.files.upload(j.file, j.name, dest, j.replace)
         uploaded.push(e.id)
+        if (e.becomes_public) landedPublic = true
       } finally {
         done += j.file.size
         const p = Math.round((done / total) * 100)
@@ -1011,6 +1018,7 @@ export class FileManager {
     const here = dest === this.parent
     const up = jobs.length === 1 ? (here ? '“{name}” uploaded' : '“{name}” uploaded to “{dest}”') : here ? '{n} files uploaded' : '{n} files uploaded to “{dest}”'
     this.report(errs, t(up, { name: jobs[0].name, n: jobs.length, dest: destName }))
+    if (landedPublic) this.msk.toast(t('It is in a public folder: anyone can see it on the Home'), true)
     if (dest === this.parent) {
       this.sel = new Set(uploaded)
       await this.refresh()

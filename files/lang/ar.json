@@ -238,5 +238,6 @@
   "Create the public link": "إنشاء الرابط العام",
   "Copy link": "نسخ الرابط",
   "Link copied": "تم نسخ الرابط",
-  "Could not copy the link": "تعذّر نسخ الرابط"
+  "Could not copy the link": "تعذّر نسخ الرابط",
+  "It is in a public folder: anyone can see it on the Home": "إنه في مجلد عام: يراه أي شخص في الصفحة الرئيسية"
 }

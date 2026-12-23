@@ -243,4 +243,5 @@ export const IT: Record<string, string> = {
   'Copy link': 'Copia il link',
   'Link copied': 'Link copiato',
   'Could not copy the link': 'Impossibile copiare il link',
-  }
+  'It is in a public folder: anyone can see it on the Home': 'È in una cartella pubblica: chiunque la vede nella Home',
+}
