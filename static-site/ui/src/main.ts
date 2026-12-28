@@ -949,7 +949,10 @@ function mount(msk: Msk) {
   // ---------- start ----------
 
   showView('list')
+  // «Open» of the Home: the page opens at `view/<id>`, with that site shown
+  const wanted = /^view\/(.+)$/.exec(msk.at ?? '')?.[1]
   void msk.loading(load()).then(() => {
-    if (restore) void openShow(restore.id, restore.hash)
+    if (wanted) void openShow(wanted)
+    else if (restore) void openShow(restore.id, restore.hash)
   })
 }
