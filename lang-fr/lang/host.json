@@ -2589,7 +2589,5 @@
   "Card": "Carte",
   "Default of the product": "Par défaut du produit",
   "This is the default of the product; saving a draft creates your own page.": "Ceci est la page par défaut du produit ; enregistrer un brouillon crée votre propre page.",
-  "Narrow": "Étroite",
-  "The whole page, read only": "La page entière, en lecture seule",
-  "Size of the preview": "Taille de l'aperçu"
+  "The whole page, read only": "La page entière, en lecture seule"
 }
