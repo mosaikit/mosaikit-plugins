@@ -2680,5 +2680,17 @@
   "Ready-made patterns": "أنماط جاهزة",
   "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "نقرة واحدة ترسم النمط فوق لون الشريط؛ واللون يأتي من السمة.",
   "Plain colour": "لون سادة",
-  "Or an image of your own": "أو صورة خاصة بك"
+  "Or an image of your own": "أو صورة خاصة بك",
+  "Compose the sign-in page and the pages you add with blocks. Each published page has a pill on the Home. Save a draft, look at the preview and publish it; nobody sees a draft.": "ركّب صفحة تسجيل الدخول والصفحات التي تضيفها باستخدام الكتل. لكل صفحة منشورة زرّ على شكل حبة في الصفحة الرئيسية. احفظ مسودة وراجع المعاينة ثم انشرها؛ لا أحد يرى المسودة.",
+  "A page needs a name.": "تحتاج الصفحة إلى اسم.",
+  "Name of the page": "اسم الصفحة",
+  "It is the text of the pill that leads to the page.": "هو نص الزر الذي يؤدي إلى الصفحة.",
+  "Remove the page \"{name}\" in every language? This cannot be undone.": "إزالة الصفحة \"{name}\" بجميع اللغات؟ لا يمكن التراجع عن ذلك.",
+  "Page removed": "تمت إزالة الصفحة",
+  "Remove the page": "إزالة الصفحة",
+  "draft": "مسودة",
+  "Add a page…": "إضافة صفحة…",
+  "For example: Services": "مثال: الخدمات",
+  "This page does not exist": "هذه الصفحة غير موجودة",
+  "It may have been taken down. Go back to the Home.": "ربما تم سحبها. عُد إلى الصفحة الرئيسية."
 }

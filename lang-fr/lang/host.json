@@ -2680,5 +2680,17 @@
   "Ready-made patterns": "Motifs prêts à l'emploi",
   "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "Un clic dessine le motif sur la couleur de la barre ; la couleur vient du thème.",
   "Plain colour": "Couleur unie",
-  "Or an image of your own": "Ou votre propre image"
+  "Or an image of your own": "Ou votre propre image",
+  "Compose the sign-in page and the pages you add with blocks. Each published page has a pill on the Home. Save a draft, look at the preview and publish it; nobody sees a draft.": "Composez la page de connexion et les pages que vous ajoutez avec des blocs. Chaque page publiée a une pastille sur l’accueil. Enregistrez un brouillon, regardez l’aperçu et publiez-la ; personne ne voit un brouillon.",
+  "A page needs a name.": "Une page a besoin d’un nom.",
+  "Name of the page": "Nom de la page",
+  "It is the text of the pill that leads to the page.": "C’est le texte de la pastille qui mène à la page.",
+  "Remove the page \"{name}\" in every language? This cannot be undone.": "Supprimer la page \"{name}\" dans toutes les langues ? Cette action est irréversible.",
+  "Page removed": "Page supprimée",
+  "Remove the page": "Supprimer la page",
+  "draft": "brouillon",
+  "Add a page…": "Ajouter une page…",
+  "For example: Services": "Par exemple : Services",
+  "This page does not exist": "Cette page n’existe pas",
+  "It may have been taken down. Go back to the Home.": "Elle a peut-être été retirée. Retournez à l’accueil."
 }

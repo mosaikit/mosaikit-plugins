@@ -2680,5 +2680,17 @@
   "Ready-made patterns": "Готовые узоры",
   "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "Один щелчок рисует узор поверх цвета панели; цвет берётся из темы.",
   "Plain colour": "Однотонный цвет",
-  "Or an image of your own": "Или своё изображение"
+  "Or an image of your own": "Или своё изображение",
+  "Compose the sign-in page and the pages you add with blocks. Each published page has a pill on the Home. Save a draft, look at the preview and publish it; nobody sees a draft.": "Составляйте страницу входа и добавляемые вами страницы из блоков. У каждой опубликованной страницы есть кнопка-«таблетка» на Главной. Сохраните черновик, посмотрите предпросмотр и опубликуйте; черновик никто не видит.",
+  "A page needs a name.": "Странице нужно название.",
+  "Name of the page": "Название страницы",
+  "It is the text of the pill that leads to the page.": "Это текст кнопки-«таблетки», ведущей на страницу.",
+  "Remove the page \"{name}\" in every language? This cannot be undone.": "Удалить страницу \"{name}\" на всех языках? Это нельзя отменить.",
+  "Page removed": "Страница удалена",
+  "Remove the page": "Удалить страницу",
+  "draft": "черновик",
+  "Add a page…": "Добавить страницу…",
+  "For example: Services": "Например: Услуги",
+  "This page does not exist": "Эта страница не существует",
+  "It may have been taken down. Go back to the Home.": "Возможно, её сняли с публикации. Вернитесь на Главную."
 }
