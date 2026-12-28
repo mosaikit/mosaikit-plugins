@@ -4,6 +4,7 @@ label = "Cartes"
 details = "Un catalogue de cartes créées avec GeoLibre. Chaque carte enregistre sa configuration (couches, styles, vue) dans un projet .geolibre.json que vous pouvez ouvrir, modifier et partager.\n\nPartagez une carte avec des collègues et des groupes, ou gardez-la privée pendant que vous travaillez dessus."
 
 [resources.maps]
+links = { open = "Ouvrir" }
 label = "Cartes"
 fields = { name = "Nom", description = "Description", config = "Configuration (.geolibre.json)", layers = "Couches" }
 

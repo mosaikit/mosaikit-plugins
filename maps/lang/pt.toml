@@ -4,6 +4,7 @@ label = "Mapas"
 details = "Um catálogo de mapas criados com o GeoLibre. Cada mapa guarda sua configuração (camadas, estilos, visualização) em um projeto .geolibre.json que você pode abrir, modificar e compartilhar.\n\nCompartilhe um mapa com colegas e grupos, ou mantenha-o privado enquanto trabalha nele."
 
 [resources.maps]
+links = { open = "Abrir" }
 label = "Mapas"
 fields = { name = "Nome", description = "Descrição", config = "Configuração (.geolibre.json)", layers = "Camadas" }
 

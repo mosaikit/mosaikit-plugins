@@ -574,5 +574,7 @@ function mount(msk: Msk) {
   // ---------- start ----------
 
   showView('list')
-  void msk.loading(load())
+  // «Open» of the Home: the page opens at `view/<id>`, the map shows as soon as the list is there
+  const wanted = /^view\/(.+)$/.exec(msk.at ?? '')?.[1]
+  void msk.loading(load().then(() => (wanted ? openShow(wanted) : undefined)))
 }

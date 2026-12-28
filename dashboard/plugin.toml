@@ -30,6 +30,12 @@ fields = [
   { key = "columns", label = "Columns", kind = "choice", options = ["auto", "2", "3"] },
 ]
 
+[[resources.links]]
+key = "open"
+label = "Open"
+route = "view/{id}"
+open = true
+
 [ui]
 entry = "index.html"
 
@@ -57,6 +63,7 @@ details = "Componi una pagina con i widget che le app del tuo spazio di lavoro o
 label = "Dashboard"
 
 [i18n.it.resources.boards]
+links = { open = "Apri" }
 label = "Bacheche"
 fields = { name = "Nome", widgets = "Widget", columns = "Colonne" }
 options.columns = { auto = "automatico", "2" = "2", "3" = "3" }

@@ -4,6 +4,7 @@ label = "Kaarten"
 details = "Een catalogus van kaarten gemaakt met GeoLibre. Elke kaart bewaart zijn configuratie (lagen, stijlen, weergave) in een project .geolibre.json dat je kunt openen, wijzigen en delen.\n\nDeel een kaart met collega's en groepen, of houd hem privé terwijl je eraan werkt."
 
 [resources.maps]
+links = { open = "Openen" }
 label = "Kaarten"
 fields = { name = "Naam", description = "Beschrijving", config = "Configuratie (.geolibre.json)", layers = "Lagen" }
 

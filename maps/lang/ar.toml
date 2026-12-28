@@ -4,6 +4,7 @@ label = "الخرائط"
 details = "كتالوج خرائط أُنشئت بـ GeoLibre. تحفظ كل خريطة إعدادها (الطبقات والأنماط والعرض) في مشروع .geolibre.json يمكنك فتحه وتعديله ومشاركته.\n\nشارك خريطة مع الزملاء والمجموعات، أو أبقها خاصة أثناء عملك عليها."
 
 [resources.maps]
+links = { open = "فتح" }
 label = "الخرائط"
 fields = { name = "الاسم", description = "الوصف", config = "الإعداد (.geolibre.json)", layers = "الطبقات" }
 

@@ -33,6 +33,12 @@ fields = [
   { key = "layers", label = "Layers", kind = "number", hidden = true },
 ]
 
+[[resources.links]]
+key = "open"
+label = "Open"
+route = "view/{id}"
+open = true
+
 [ui]
 entry = "index.html"
 public_view = "public.html"
@@ -66,6 +72,7 @@ description = "Catalogo di mappe GeoLibre: configurazione salvata nel progetto .
 label = "Mappe"
 
 [i18n.it.resources.maps]
+links = { open = "Apri" }
 label = "Mappe"
 fields = { name = "Nome", description = "Descrizione", config = "Configurazione (.geolibre.json)", layers = "Livelli" }
 
