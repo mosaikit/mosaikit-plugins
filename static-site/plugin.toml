@@ -43,6 +43,12 @@ fields = [
   { key = "logo_bg", label = "Logo background", kind = "text", hidden = true },
 ]
 
+[[resources.links]]
+key = "open"
+label = "Open"
+route = "view/{id}"
+open = true
+
 [ui]
 entry = "index.html"
 
@@ -61,6 +67,7 @@ description = "Pubblica siti statici da archivi zip, condivisibili e con link pu
 label = "Siti"
 
 [i18n.it.resources.sites]
+links = { open = "Apri" }
 label = "Sito"
 fields = { name = "Nome", description = "Descrizione", zip_name = "Zip caricato", entry = "Pagina iniziale", files = "File", size = "Dimensione (byte)", url = "Indirizzo web", framable = "Incorporabile", thumbnail = "Miniatura", logo = "Logo", logo_bg = "Sfondo del logo" }
 

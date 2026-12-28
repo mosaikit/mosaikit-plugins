@@ -4,6 +4,7 @@ label = "Sitios"
 details = "Publica un sitio estático desde un archivo zip.\n\nCada sitio se puede compartir con compañeros y grupos y abrir a cualquiera con un enlace público que puedes revocar en cualquier momento. Los sitios se sirven desde un origen separado, así que sus scripts nunca llegan a la plataforma."
 
 [resources.sites]
+links = { open = "Abrir" }
 label = "Sitios"
 fields = { name = "Nombre", description = "Descripción", zip_name = "Zip subido", entry = "Página inicial", files = "Archivos", size = "Tamaño (bytes)", url = "Dirección web", framable = "Incrustable", thumbnail = "Miniatura", logo = "Logotipo", logo_bg = "Fondo del logotipo" }
 
