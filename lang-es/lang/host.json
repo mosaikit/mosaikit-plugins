@@ -2666,5 +2666,9 @@
   "Image of the band": "Imagen de la banda",
   "Lines with a tick (one per line, up to 4)": "Líneas con marca (una por línea, hasta 4)",
   "Side panel of the sign-in page": "Panel lateral de la página de acceso",
-  "The panel is hidden: turn on «Panel of the product» to see these changes.": "El panel está oculto: pon «Panel del producto» en Mostrar para ver estos cambios."
+  "The panel is hidden: turn on «Panel of the product» to see these changes.": "El panel está oculto: pon «Panel del producto» en Mostrar para ver estos cambios.",
+  "Page settings": "Ajustes de la página",
+  "Resize the components": "Cambiar el tamaño de los componentes",
+  "Resize the settings": "Cambiar el tamaño de los ajustes",
+  "Drag to resize": "Arrastra para cambiar el tamaño"
 }
