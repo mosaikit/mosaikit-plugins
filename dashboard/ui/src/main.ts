@@ -409,6 +409,9 @@ function mount(msk: Msk) {
     try {
       widgets = await msk.call<Widget[]>('dashboard.widgets', {})
       loadedAt = Date.now()
+      // «Open» of the Home: the page opens at `view/<id>`, with that board
+      const wanted = /^view\/(.+)$/.exec(msk.at ?? '')?.[1]
+      if (wanted) current = wanted
       await loadBoards()
       // the first time: a board with every widget that is offered
       if (!boards.length && widgets.length && msk.can('create')) {
