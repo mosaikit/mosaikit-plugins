@@ -2588,5 +2588,8 @@
   "A label is needed.": "Een label is nodig.",
   "Card": "Kaart",
   "Default of the product": "Standaard van het product",
-  "This is the default of the product; saving a draft creates your own page.": "Dit is de standaardpagina van het product; als je een concept opslaat, maak je je eigen pagina."
+  "This is the default of the product; saving a draft creates your own page.": "Dit is de standaardpagina van het product; als je een concept opslaat, maak je je eigen pagina.",
+  "Narrow": "Smal",
+  "The whole page, read only": "De hele pagina, alleen-lezen",
+  "Size of the preview": "Grootte van het voorbeeld"
 }

@@ -2588,5 +2588,8 @@
   "A label is needed.": "التسمية مطلوبة.",
   "Card": "بطاقة",
   "Default of the product": "الافتراضي للمنتج",
-  "This is the default of the product; saving a draft creates your own page.": "هذه هي الصفحة الافتراضية للمنتج؛ حفظ مسودة ينشئ صفحتك الخاصة."
+  "This is the default of the product; saving a draft creates your own page.": "هذه هي الصفحة الافتراضية للمنتج؛ حفظ مسودة ينشئ صفحتك الخاصة.",
+  "Narrow": "ضيق",
+  "The whole page, read only": "الصفحة كاملة، للقراءة فقط",
+  "Size of the preview": "حجم المعاينة"
 }

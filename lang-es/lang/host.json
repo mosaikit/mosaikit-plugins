@@ -2588,5 +2588,8 @@
   "A label is needed.": "Falta una etiqueta.",
   "Card": "Tarjeta",
   "Default of the product": "Predeterminada del producto",
-  "This is the default of the product; saving a draft creates your own page.": "Esta es la página predeterminada del producto; al guardar un borrador creas tu propia página."
+  "This is the default of the product; saving a draft creates your own page.": "Esta es la página predeterminada del producto; al guardar un borrador creas tu propia página.",
+  "Narrow": "Estrecha",
+  "The whole page, read only": "La página completa, solo lectura",
+  "Size of the preview": "Tamaño de la vista previa"
 }
