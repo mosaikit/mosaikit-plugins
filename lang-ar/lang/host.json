@@ -2589,5 +2589,8 @@
   "Card": "بطاقة",
   "Default of the product": "الافتراضي للمنتج",
   "This is the default of the product; saving a draft creates your own page.": "هذه هي الصفحة الافتراضية للمنتج؛ حفظ مسودة ينشئ صفحتك الخاصة.",
-  "The whole page, read only": "الصفحة كاملة، للقراءة فقط"
+  "The whole page, read only": "الصفحة كاملة، للقراءة فقط",
+  "Show the components": "إظهار المكوّنات",
+  "Hide the components": "إخفاء المكوّنات",
+  "Components": "المكوّنات"
 }
