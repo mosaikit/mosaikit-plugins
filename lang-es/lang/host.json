@@ -2670,5 +2670,15 @@
   "Page settings": "Ajustes de la página",
   "Resize the components": "Cambiar el tamaño de los componentes",
   "Resize the settings": "Cambiar el tamaño de los ajustes",
-  "Drag to resize": "Arrastra para cambiar el tamaño"
+  "Drag to resize": "Arrastra para cambiar el tamaño",
+  "Mosaic": "Mosaico",
+  "Waves": "Ondas",
+  "Dots": "Puntos",
+  "Diagonal": "Diagonales",
+  "Glow": "Resplandor",
+  "Bars": "Barras",
+  "Ready-made patterns": "Motivos ya hechos",
+  "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "Un clic dibuja el motivo sobre el color de la barra; el color viene del tema.",
+  "Plain colour": "Color liso",
+  "Or an image of your own": "O una imagen propia"
 }
