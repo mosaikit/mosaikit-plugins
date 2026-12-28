@@ -2589,7 +2589,5 @@
   "Card": "Cartão",
   "Default of the product": "Predefinição do produto",
   "This is the default of the product; saving a draft creates your own page.": "Esta é a página predefinida do produto; ao guardar um rascunho cria a sua própria página.",
-  "Narrow": "Estreita",
-  "The whole page, read only": "A página completa, só de leitura",
-  "Size of the preview": "Tamanho da pré-visualização"
+  "The whole page, read only": "A página completa, só de leitura"
 }

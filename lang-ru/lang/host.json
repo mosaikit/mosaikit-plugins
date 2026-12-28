@@ -2589,7 +2589,5 @@
   "Card": "Карточка",
   "Default of the product": "Стандартная страница продукта",
   "This is the default of the product; saving a draft creates your own page.": "Это страница продукта по умолчанию; сохранив черновик, вы создадите собственную страницу.",
-  "Narrow": "Узкий",
-  "The whole page, read only": "Вся страница, только для чтения",
-  "Size of the preview": "Размер предпросмотра"
+  "The whole page, read only": "Вся страница, только для чтения"
 }
