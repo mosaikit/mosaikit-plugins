@@ -2589,5 +2589,8 @@
   "Card": "卡片",
   "Default of the product": "产品默认页面",
   "This is the default of the product; saving a draft creates your own page.": "这是产品的默认页面；保存草稿会创建你自己的页面。",
-  "The whole page, read only": "完整页面，只读"
+  "The whole page, read only": "完整页面，只读",
+  "Show the components": "显示组件",
+  "Hide the components": "隐藏组件",
+  "Components": "组件"
 }
