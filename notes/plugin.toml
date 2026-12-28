@@ -42,11 +42,6 @@ fields = [
   { key = "archived", label = "Archived", kind = "bool", hidden = true },
 ]
 
-[[resources.links]]
-key = "demo"
-label = "Demo link of the app (1.9)"
-route = "demo/{id}"
-
 # The tags of a person, each with its own colour (a note keeps the names of its tags).
 [[resources]]
 name = "note_tags"
