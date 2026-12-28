@@ -2588,5 +2588,8 @@
   "A label is needed.": "需要填写标签。",
   "Card": "卡片",
   "Default of the product": "产品默认页面",
-  "This is the default of the product; saving a draft creates your own page.": "这是产品的默认页面；保存草稿会创建你自己的页面。"
+  "This is the default of the product; saving a draft creates your own page.": "这是产品的默认页面；保存草稿会创建你自己的页面。",
+  "Narrow": "窄",
+  "The whole page, read only": "完整页面，只读",
+  "Size of the preview": "预览大小"
 }
