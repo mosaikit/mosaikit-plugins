@@ -2680,5 +2680,17 @@
   "Ready-made patterns": "现成图案",
   "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "一键将图案绘制在顶栏颜色之上;颜色来自主题。",
   "Plain colour": "纯色",
-  "Or an image of your own": "或使用你自己的图片"
+  "Or an image of your own": "或使用你自己的图片",
+  "Compose the sign-in page and the pages you add with blocks. Each published page has a pill on the Home. Save a draft, look at the preview and publish it; nobody sees a draft.": "用区块组合登录页和你添加的页面。每个已发布的页面在主页上都有一个胶囊按钮。保存草稿,查看预览后发布;没有人能看到草稿。",
+  "A page needs a name.": "页面需要一个名称。",
+  "Name of the page": "页面名称",
+  "It is the text of the pill that leads to the page.": "这是通向该页面的胶囊按钮上的文字。",
+  "Remove the page \"{name}\" in every language? This cannot be undone.": "删除所有语言的页面\"{name}\"?此操作无法撤销。",
+  "Page removed": "页面已删除",
+  "Remove the page": "删除页面",
+  "draft": "草稿",
+  "Add a page…": "添加页面…",
+  "For example: Services": "例如:服务",
+  "This page does not exist": "此页面不存在",
+  "It may have been taken down. Go back to the Home.": "它可能已被下线。请返回主页。"
 }

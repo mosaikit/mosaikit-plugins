@@ -2680,5 +2680,17 @@
   "Ready-made patterns": "Kant-en-klare patronen",
   "One click draws the pattern over the colour of the bar; the colour comes from the theme.": "Met één klik teken je het patroon over de kleur van de balk; de kleur komt uit het thema.",
   "Plain colour": "Effen kleur",
-  "Or an image of your own": "Of een eigen afbeelding"
+  "Or an image of your own": "Of een eigen afbeelding",
+  "Compose the sign-in page and the pages you add with blocks. Each published page has a pill on the Home. Save a draft, look at the preview and publish it; nobody sees a draft.": "Stel de aanmeldpagina en de pagina’s die je toevoegt samen met blokken. Elke gepubliceerde pagina heeft een pil op de Home. Sla een concept op, bekijk het voorbeeld en publiceer het; niemand ziet een concept.",
+  "A page needs a name.": "Een pagina heeft een naam nodig.",
+  "Name of the page": "Naam van de pagina",
+  "It is the text of the pill that leads to the page.": "Het is de tekst van de pil die naar de pagina leidt.",
+  "Remove the page \"{name}\" in every language? This cannot be undone.": "De pagina \"{name}\" in alle talen verwijderen? Dit kan niet ongedaan worden gemaakt.",
+  "Page removed": "Pagina verwijderd",
+  "Remove the page": "Pagina verwijderen",
+  "draft": "concept",
+  "Add a page…": "Een pagina toevoegen…",
+  "For example: Services": "Bijvoorbeeld: Diensten",
+  "This page does not exist": "Deze pagina bestaat niet",
+  "It may have been taken down. Go back to the Home.": "Mogelijk is ze offline gehaald. Ga terug naar de Home."
 }
