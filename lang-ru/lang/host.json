@@ -2693,5 +2693,22 @@
   "For example: Services": "Например: Услуги",
   "This page does not exist": "Эта страница не существует",
   "It may have been taken down. Go back to the Home.": "Возможно, её сняли с публикации. Вернитесь на Главную.",
-  "Contact": "Контакт"
+  "Contact": "Контакт",
+  "Words that help to find the item in the search and in the filters. Press Enter after each word.": "Слова, которые помогают найти элемент в поиске и в фильтрах. Нажимайте Enter после каждого слова.",
+  "Type a word and press Enter": "Введите слово и нажмите Enter",
+  "The language of the contents. Pick one or more, or type a code such as pt-BR.": "Язык содержимого. Выберите один или несколько либо введите код, например pt-BR.",
+  "What others may do with it. Pick a common licence or write your own.": "Что другие могут с ним делать. Выберите распространённую лицензию или напишите свою.",
+  "Who answers the questions about it.": "Кто отвечает на вопросы.",
+  "Name and surname, or the office": "Имя и фамилия или отдел",
+  "An address where people can write.": "Адрес, по которому можно написать.",
+  "A web page with more information.": "Веб-страница с дополнительной информацией.",
+  "When the contents were made.": "Когда было создано содержимое.",
+  "When the contents last changed.": "Когда содержимое менялось в последний раз.",
+  "The area it covers: drag on the map, or draw the box.": "Охватываемая область: перетащите на карте или нарисуйте рамку.",
+  "To be found": "Чтобы найти",
+  "All rights reserved": "Все права защищены",
+  "{n} of {m} filled": "Заполнено полей: {n} из {m}",
+  "Completed": "Заполнено",
+  "Dates": "Даты",
+  "required": "обязательно"
 }

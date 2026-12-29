@@ -2693,5 +2693,22 @@
   "For example: Services": "Bijvoorbeeld: Diensten",
   "This page does not exist": "Deze pagina bestaat niet",
   "It may have been taken down. Go back to the Home.": "Mogelijk is ze offline gehaald. Ga terug naar de Home.",
-  "Contact": "Contact"
+  "Contact": "Contact",
+  "Words that help to find the item in the search and in the filters. Press Enter after each word.": "Woorden die helpen het te vinden in de zoekfunctie en de filters. Druk na elk woord op Enter.",
+  "Type a word and press Enter": "Typ een woord en druk op Enter",
+  "The language of the contents. Pick one or more, or type a code such as pt-BR.": "De taal van de inhoud. Kies er een of meer, of typ een code zoals pt-BR.",
+  "What others may do with it. Pick a common licence or write your own.": "Wat anderen ermee mogen doen. Kies een gangbare licentie of schrijf een eigen licentie.",
+  "Who answers the questions about it.": "Wie de vragen beantwoordt.",
+  "Name and surname, or the office": "Voor- en achternaam, of de afdeling",
+  "An address where people can write.": "Een adres om naartoe te schrijven.",
+  "A web page with more information.": "Een webpagina met meer informatie.",
+  "When the contents were made.": "Wanneer de inhoud is gemaakt.",
+  "When the contents last changed.": "Wanneer de inhoud voor het laatst is gewijzigd.",
+  "The area it covers: drag on the map, or draw the box.": "Het gebied dat het dekt: sleep op de kaart of teken het vak.",
+  "To be found": "Om gevonden te worden",
+  "All rights reserved": "Alle rechten voorbehouden",
+  "{n} of {m} filled": "{n} van {m} velden ingevuld",
+  "Completed": "Voltooid",
+  "Dates": "Data",
+  "required": "verplicht"
 }
