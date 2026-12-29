@@ -2693,5 +2693,22 @@
   "For example: Services": "مثال: الخدمات",
   "This page does not exist": "هذه الصفحة غير موجودة",
   "It may have been taken down. Go back to the Home.": "ربما تم سحبها. عُد إلى الصفحة الرئيسية.",
-  "Contact": "جهة الاتصال"
+  "Contact": "جهة الاتصال",
+  "Words that help to find the item in the search and in the filters. Press Enter after each word.": "كلمات تساعد على العثور عليه في البحث وفي عوامل التصفية. اضغط Enter بعد كل كلمة.",
+  "Type a word and press Enter": "اكتب كلمة واضغط Enter",
+  "The language of the contents. Pick one or more, or type a code such as pt-BR.": "لغة المحتوى. اختر لغة أو أكثر، أو اكتب رمزًا مثل pt-BR.",
+  "What others may do with it. Pick a common licence or write your own.": "ما يمكن للآخرين فعله به. اختر ترخيصًا شائعًا أو اكتب ترخيصك.",
+  "Who answers the questions about it.": "من يجيب عن الأسئلة.",
+  "Name and surname, or the office": "الاسم واللقب، أو المكتب",
+  "An address where people can write.": "عنوان يمكن المراسلة عليه.",
+  "A web page with more information.": "صفحة ويب تحتوي على مزيد من المعلومات.",
+  "When the contents were made.": "متى أُنشئ المحتوى.",
+  "When the contents last changed.": "متى تغيّر المحتوى آخر مرة.",
+  "The area it covers: drag on the map, or draw the box.": "المنطقة التي يغطيها: اسحب على الخريطة أو ارسم المربع.",
+  "To be found": "ليسهل العثور عليه",
+  "All rights reserved": "جميع الحقوق محفوظة",
+  "{n} of {m} filled": "تمت تعبئة {n} من {m} حقلًا",
+  "Completed": "مكتمل",
+  "Dates": "التواريخ",
+  "required": "مطلوب"
 }

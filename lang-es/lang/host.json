@@ -2693,5 +2693,22 @@
   "For example: Services": "Por ejemplo: Servicios",
   "This page does not exist": "Esta página no existe",
   "It may have been taken down. Go back to the Home.": "Puede que se haya retirado. Vuelve a la Home.",
-  "Contact": "Contacto"
+  "Contact": "Contacto",
+  "Words that help to find the item in the search and in the filters. Press Enter after each word.": "Palabras que ayudan a encontrarlo en la búsqueda y en los filtros. Pulsa Intro después de cada palabra.",
+  "Type a word and press Enter": "Escribe una palabra y pulsa Intro",
+  "The language of the contents. Pick one or more, or type a code such as pt-BR.": "El idioma de los contenidos. Elige uno o más, o escribe un código como pt-BR.",
+  "What others may do with it. Pick a common licence or write your own.": "Qué pueden hacer otros con él. Elige una licencia habitual o escribe la tuya.",
+  "Who answers the questions about it.": "Quién responde a las preguntas.",
+  "Name and surname, or the office": "Nombre y apellidos, o la oficina",
+  "An address where people can write.": "Una dirección a la que escribir.",
+  "A web page with more information.": "Una página web con más información.",
+  "When the contents were made.": "Cuándo se crearon los contenidos.",
+  "When the contents last changed.": "Cuándo cambiaron los contenidos por última vez.",
+  "The area it covers: drag on the map, or draw the box.": "El área que cubre: arrastra en el mapa o dibuja el recuadro.",
+  "To be found": "Para ser encontrado",
+  "All rights reserved": "Todos los derechos reservados",
+  "{n} of {m} filled": "{n} de {m} campos rellenados",
+  "Completed": "Completado",
+  "Dates": "Fechas",
+  "required": "obligatorio"
 }

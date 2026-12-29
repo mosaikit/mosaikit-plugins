@@ -2693,5 +2693,22 @@
   "For example: Services": "例如:服务",
   "This page does not exist": "此页面不存在",
   "It may have been taken down. Go back to the Home.": "它可能已被下线。请返回主页。",
-  "Contact": "联系人"
+  "Contact": "联系人",
+  "Words that help to find the item in the search and in the filters. Press Enter after each word.": "有助于在搜索和筛选中找到它的词。每输入一个词后按回车键。",
+  "Type a word and press Enter": "输入一个词并按回车键",
+  "The language of the contents. Pick one or more, or type a code such as pt-BR.": "内容的语言。选择一种或多种，或输入代码，如 pt-BR。",
+  "What others may do with it. Pick a common licence or write your own.": "其他人可以用它做什么。选择常见许可协议或自行填写。",
+  "Who answers the questions about it.": "由谁回答相关问题。",
+  "Name and surname, or the office": "姓名，或部门",
+  "An address where people can write.": "可以联系的地址。",
+  "A web page with more information.": "包含更多信息的网页。",
+  "When the contents were made.": "内容的创建时间。",
+  "When the contents last changed.": "内容最近一次更改的时间。",
+  "The area it covers: drag on the map, or draw the box.": "它覆盖的区域：在地图上拖动，或绘制方框。",
+  "To be found": "便于查找",
+  "All rights reserved": "保留所有权利",
+  "{n} of {m} filled": "已填写 {n}/{m} 个字段",
+  "Completed": "已完成",
+  "Dates": "日期",
+  "required": "必填"
 }
