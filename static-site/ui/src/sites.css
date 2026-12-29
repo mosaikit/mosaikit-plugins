@@ -47,7 +47,7 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 :is(.msks, .msks-modal) .card { position: relative; display: flex; flex-direction: column; border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent); border-radius: 16px; overflow: hidden; background: linear-gradient(180deg, var(--panel), color-mix(in srgb, var(--fg) 4%, var(--panel))); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 6px 16px rgba(0, 0, 0, 0.14); transition: transform .15s, box-shadow .15s, border-color .15s; }
 :is(.msks, .msks-modal) .card:hover { transform: translateY(-3px); border-color: var(--acc-line); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14), 0 14px 28px rgba(0, 0, 0, 0.22); }
 :is(.msks, .msks-modal) .cardpic { position: relative; height: 158px; background: linear-gradient(135deg, color-mix(in srgb, var(--fg) 12%, var(--panel)), color-mix(in srgb, var(--acc) 18%, var(--panel))); }
-:is(.msks, .msks-modal) .cardpic::after { content: ""; position: absolute; inset: auto 0 0 0; height: 42%; background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.3)); pointer-events: none; }
+:is(.msks, .msks-modal) .cardpic:not(.msk-cover)::after { content: ""; position: absolute; inset: auto 0 0 0; height: 42%; background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.3)); pointer-events: none; }
 :is(.msks, .msks-modal) .cardthumb { display: block; padding: 0; border: 0; background: none; cursor: pointer; width: 100%; height: 100%; }
 :is(.msks, .msks-modal) .cardthumb:disabled { cursor: default; }
 :is(.msks, .msks-modal) .thumb { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -62,7 +62,7 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 :is(.msks, .msks-modal) .cardline { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; }
 :is(.msks, .msks-modal) .cardmeta { font-size: 11px; color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
 :is(.msks, .msks-modal) .cardowner { max-width: 60%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 1px solid var(--acc-line); background: var(--acc-soft); }
-:is(.msks, .msks-modal) .carddesc { font-size: 13px; opacity: 0.78; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+:is(.msks, .msks-modal) .carddesc { font-size: 13px; opacity: 0.78; line-height: 1.35; }
 :is(.msks, .msks-modal) .cardtags { display: flex; flex-wrap: wrap; gap: 6px; }
 :is(.msks, .msks-modal) .cardtags:empty { display: none; }
 :is(.msks, .msks-modal) .cardfoot { display: flex; align-items: center; justify-content: flex-end; gap: 8px; padding: 4px 10px 10px; min-height: 32px; }
@@ -133,20 +133,21 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 :is(.msks, .msks-modal) .cards { grid-template-columns: repeat(auto-fill, 284px); gap: 20px; }
 :is(.msks, .msks-modal) .placeholder { background: radial-gradient(at 18% 20%, hsl(var(--hue) 80% 58%) 0, transparent 55%), radial-gradient(at 85% 15%, hsl(calc(var(--hue) + 60) 80% 58%) 0, transparent 55%), radial-gradient(at 60% 100%, hsl(calc(var(--hue) + 120) 75% 55%) 0, transparent 55%), hsl(var(--hue) 55% 38%); }
 /* spotlight */
-:is(.msks, .msks-modal) .card.spot { aspect-ratio: 5 / 6; --mx: 50%; --my: 50%; padding: 1px; border: 0; overflow: visible; background: color-mix(in srgb, var(--fg) 14%, transparent); border-radius: 20px; box-shadow: none; }
+:is(.msks, .msks-modal) .card.spot { --mx: 50%; --my: 50%; padding: 1px; border: 0; overflow: visible; background: color-mix(in srgb, var(--fg) 14%, transparent); border-radius: 10px; box-shadow: none; }
 :is(.msks, .msks-modal) .card.spot::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(260px circle at var(--mx) var(--my), var(--acc), transparent 60%); opacity: 0; transition: opacity 0.25s; }
 :is(.msks, .msks-modal) .card.spot:hover { transform: translateY(-3px); box-shadow: none; }
 :is(.msks, .msks-modal) .card.spot:hover::before { opacity: 1; }
-:is(.msks, .msks-modal) .spotin { position: relative; display: flex; flex-direction: column; height: 100%; border-radius: 19px; overflow: hidden; background: var(--panel); }
+:is(.msks, .msks-modal) .spotin { position: relative; display: flex; flex-direction: column; height: 100%; border-radius: 9px; overflow: hidden; background: var(--panel); }
 :is(.msks, .msks-modal) .spotin::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(220px circle at var(--mx) var(--my), color-mix(in srgb, var(--acc) 14%, transparent), transparent 70%); }
-:is(.msks, .msks-modal) .card.spot .cardpic { flex: 1; min-height: 90px; height: auto; margin: 10px 10px 0; border-radius: 12px; overflow: hidden; }
-:is(.msks, .msks-modal) .card.spot .cardpic::after { display: none; }
+:is(.msks, .msks-modal) .card.spot .cardpic { flex: none; height: 163px; margin: 10px 10px 0; border-radius: 6px; overflow: hidden; }
+:is(.msks, .msks-modal) .card.spot .cardpic:not(.msk-cover)::after { display: none; }
 :is(.msks, .msks-modal) .spothead { display: flex; align-items: center; gap: 10px; min-width: 0; }
+:is(.msks, .msks-modal) .spotapp { flex: none; color: var(--acc); align-self: flex-start; margin-top: 2px; }
 :is(.msks, .msks-modal) .spotlogo { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; color: #fff; object-fit: cover; background: linear-gradient(135deg, hsl(var(--hue) 70% 52%), hsl(calc(var(--hue) + 45) 75% 42%)); }
 :is(.msks, .msks-modal) .logoimg { width: auto; max-width: 120px; object-fit: contain; box-sizing: border-box; padding: 3px; background: var(--logobg, transparent); }
 :is(.msks, .msks-modal) .rowlogo.logoimg { max-width: 140px; padding: 4px; }
 :is(.msks, .msks-modal) .card.spot .cardname { font-size: 16px; font-weight: 700; }
-:is(.msks, .msks-modal) .card.spot .cardbody { flex: none; }
+:is(.msks, .msks-modal) .card.spot .cardbody { flex: 1; }
 :is(.msks, .msks-modal) .card.spot .cardowner { max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 1px solid var(--acc-line); background: var(--acc-soft); }
 :is(.msks, .msks-modal) .card.spot .cardfoot { position: relative; z-index: 1; justify-content: space-between; }
 /* compact rows */
@@ -166,8 +167,8 @@ dialog.msks-modal { width: min(680px, calc(100vw - 32px)); }
 :is(.msks, .msks-modal) .rowowner { white-space: nowrap; border: 1px solid var(--acc-line); background: var(--acc-soft); }
 
 /* ---- layered neutral shadows (close edge, soft spread, wide ambient); on hover they grow and a thin ring in the accent of the theme appears ---- */
-:is(.msks, .msks-modal) .card.spot { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 8px 16px -6px rgba(0, 0, 0, 0.28), 0 22px 38px -14px rgba(0, 0, 0, 0.35); transition: transform 0.25s, box-shadow 0.25s; }
-:is(.msks, .msks-modal) .card.spot:hover { box-shadow: 0 2px 4px rgba(0, 0, 0, 0.22), 0 14px 24px -6px rgba(0, 0, 0, 0.34), 0 34px 54px -14px rgba(0, 0, 0, 0.45), 0 0 0 1px color-mix(in srgb, var(--acc) 55%, transparent); }
+:is(.msks, .msks-modal) .card.spot { box-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.1), 0 4px 8px -3px rgba(0, 0, 0, 0.14), 0 11px 19px -7px rgba(0, 0, 0, 0.18); transition: transform 0.25s, box-shadow 0.25s; }
+:is(.msks, .msks-modal) .card.spot:hover { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.11), 0 7px 12px -3px rgba(0, 0, 0, 0.17), 0 17px 27px -7px rgba(0, 0, 0, 0.23), 0 0 0 1px color-mix(in srgb, var(--acc) 55%, transparent); }
 :is(.msks, .msks-modal) .frow { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 8px 18px -10px rgba(0, 0, 0, 0.3); }
 :is(.msks, .msks-modal) .frow:hover { box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12), 0 14px 26px -10px rgba(0, 0, 0, 0.38); }
 

@@ -22,7 +22,7 @@
 .bk-star { font: inherit; font-size: 20px; line-height: 1; padding: 4px 6px; border: 0; background: none; color: var(--fg); cursor: pointer; border-radius: var(--r-s); }
 .bk-star:hover:not(:disabled) { background: var(--acc-soft); }
 .bk-star:disabled { cursor: default; opacity: 0.6; }
-.bk-note { margin: 0; font-size: 13px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bk-note { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 .bk-tags { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
 .bk-tag { font-size: 11px; padding: 1px 8px; border-radius: var(--r-pill); border: 1px solid var(--line); color: var(--dim); }
 .bk-acts { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-top: var(--sp-2); }

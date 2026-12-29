@@ -3,7 +3,7 @@
 // the list kept in this browser). Like the Sites plugin did for a site by address, the host looks at the page
 // (`msk.web.probe`, permission `web`): when the bookmark is saved, to fill the title and the picture that are missing, and at
 // every open in a frame, because a site that forbids framing opens in a new tab. Every text is a DOM text node.
-import { copyText } from '@mosaikit/plugin-api'
+import { appCover, appHue, clampedText, copyText } from '@mosaikit/plugin-api'
 import '@mosaikit/plugin-api/style.css'
 import './bookmarks.css'
 import {
@@ -25,7 +25,7 @@ import {
   type Msk,
   type Row,
 } from '@mosaikit/plugin-api'
-import { applyFilter, chunk, cleanTags, columnsFor, effectiveMode, hostOf, hueOf, parseOpenMode, parseTags, safeHref, safeThumbnail, tagCounts, toggleTag, withScheme, type BookmarkLike, type Filter, type OpenMode } from './logic.ts'
+import { applyFilter, chunk, cleanTags, columnsFor, effectiveMode, hostOf, parseOpenMode, parseTags, safeHref, safeThumbnail, tagCounts, toggleTag, withScheme, type BookmarkLike, type Filter, type OpenMode } from './logic.ts'
 import { toThumbnail } from './thumb.ts'
 import { CSV_HEADER, clip, findDuplicates, normalizeUrl, parseBrowserHtml, parseCsvBookmarks, parseCsvText, planImport, toBrowserHtml, toCsvRows } from './io.ts'
 import { bindTexts, TEXTS, langOf, sub } from './texts.ts'
@@ -284,8 +284,8 @@ function mount(msk: Msk) {
     const c = el('article', { class: 'bk-card', 'data-testid': 'bookmark' })
     const mode = effectiveMode(b.openMode, defaultMode)
     const href = safeHref(b.url)
-    // the picture of the site, or a placeholder in a colour of its host (the same every time)
-    const pic = b.thumbnail ? el('img', { class: 'bk-pic', src: b.thumbnail, alt: '', loading: 'lazy' }) : el('span', { class: 'bk-pic ph', 'aria-hidden': 'true', style: `--hue:${hueOf(hostOf(b.url))}` }, (b.title.trim()[0] ?? hostOf(b.url)[0] ?? '?').toUpperCase())
+    // the picture of the site, or the cover of the Home for the app
+    const pic = b.thumbnail ? el('img', { class: 'bk-pic', src: b.thumbnail, alt: '', loading: 'lazy' }) : appCover(appHue('com.mosaikit.bookmarks'), ['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'], 'bk-pic')
     const thumb = el('div', { class: 'bk-thumb' }, pic, el('span', { class: 'bk-mode ' + mode, 'data-testid': 'bookmark-mode' }, mode === 'frame' ? tr().badgeFrame : tr().badgeTab))
     c.append(href ? Object.assign(el('a', { class: 'bk-thumb-link', href, target: '_blank', rel: 'noopener noreferrer', 'aria-hidden': 'true', tabindex: '-1' }, thumb), { onclick: (e: MouseEvent) => (mode === 'frame' ? (e.preventDefault(), void openFrame(b)) : undefined) }) : thumb)
     const star = el(
@@ -303,7 +303,7 @@ function mount(msk: Msk) {
         star,
       ),
     )
-    if (b.note.trim()) c.append(el('p', { class: 'bk-note' }, b.note))
+    if (b.note.trim()) c.append(clampedText('p', b.note, 'bk-note'))
     if (b.tags.length) c.append(el('div', { class: 'bk-tags' }, ...b.tags.map((t) => el('span', { class: 'bk-tag' }, t))))
     const acts = el('div', { class: 'bk-acts' })
     if (href && mode === 'frame') {
