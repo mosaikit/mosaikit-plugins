@@ -17,7 +17,7 @@
 
 import '@mosaikit/plugin-api/style.css'
 import './sites.css'
-import { connect, dialog, downloadCsv, emptyState, filteredEmpty, pageBody, pageHead, type Msk, type Row, type SiteInfo } from '@mosaikit/plugin-api'
+import { appCover, appHue, clampedText, connect, dialog, downloadCsv, emptyState, filteredEmpty, pageBody, pageHead, type Msk, type Row, type SiteInfo } from '@mosaikit/plugin-api'
 import { h, errText } from './dom.ts'
 import { bookmarkRows, BOOKMARKS_HEADER } from './tobookmarks.ts'
 import { followHost, plural, reloadIfStale, t } from './i18n.ts'
@@ -326,14 +326,11 @@ function mount(msk: Msk) {
 
   // ---------- list ----------
 
-  /** The thumbnail of a site, or its placeholder (the first letter of the name over a colour of the name). */
+  /** The thumbnail of a site, or its placeholder (the cover of the Home for the app). */
   function thumbEl(r: Row, cls: string) {
     const src = thumbOf(r)
     if (src) return h('img', { class: cls, src, alt: '', loading: 'lazy' })
-    const name = valOf(r, 'name')
-    const hue = hueOf(name)
-    const ph = h('span', { class: cls + ' placeholder', 'aria-hidden': 'true', style: `--hue: ${hue}` }, isWeb(r) ? '🌐' : (name.trim()[0] ?? '·').toUpperCase())
-    return ph
+    return appCover(appHue('com.mosaikit.static-site'), ['M3 3h7v7H3z', 'M14 3h7v7h-7z', 'M14 14h7v7h-7z', 'M3 14h7v7H3z'], cls)
   }
 
   function renderRows() {
@@ -399,7 +396,7 @@ function mount(msk: Msk) {
   const tagsOf = (r: Row) => h('div', { class: 'cardtags' }, ...badges(r).filter((x) => x && !(r.shared && x.textContent === t('shared'))))
   const descOf = (r: Row) => {
     const desc = valOf(r, 'description').trim()
-    return desc ? h('div', { class: 'carddesc', title: desc }, desc.split('\n')[0] ?? '') : null
+    return desc ? clampedText('div', desc, 'carddesc') : null
   }
 
   /** The card: the picture in a frame, the logo with the name, and a light that follows the pointer. */
@@ -415,7 +412,7 @@ function mount(msk: Msk) {
         h(
           'div',
           { class: 'cardbody' },
-          h('div', { class: 'spothead' }, logoEl(r, 'spotlogo'), h('h3', { class: 'cardname' }, hasSite(r) ? nameLink(r) : valOf(r, 'name'))),
+          h('div', { class: 'spothead' }, appIconEl(), h('h3', { class: 'cardname' }, hasSite(r) ? nameLink(r) : valOf(r, 'name'))),
           whereOf(r) ? h('div', { class: 'cardmeta mono', title: whereOf(r) }, whereOf(r)) : null,
           descOf(r),
           tagsOf(r),
@@ -467,10 +464,20 @@ function mount(msk: Msk) {
   }
   // line icons (24x24, drawn with the colour of the text), made as nodes: no markup from strings
   const ICONS: Record<string, string[]> = {
+    app: ['M3 3h7v7H3z', 'M14 3h7v7h-7z', 'M14 14h7v7h-7z', 'M3 14h7v7H3z'],
     open: ['M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z', 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z'],
     edit: ['M12 20h9', 'M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'],
     share: ['M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2', 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z', 'M22 21v-2a4 4 0 0 0-3-3.9', 'M16 3.1a4 4 0 0 1 0 7.8'],
     del: ['M3 6h18', 'M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2', 'M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6', 'M10 11v6', 'M14 11v6'],
+  }
+  /** The icon of the app, before the name of the card (as in the Home). */
+  function appIconEl(): SVGElement {
+    const el = icon('app')
+    el.setAttribute('width', '16')
+    el.setAttribute('height', '16')
+    el.setAttribute('class', 'spotapp')
+    el.setAttribute('aria-hidden', 'true')
+    return el
   }
   function icon(kind: string): SVGElement {
     const el = document.createElementNS('http://www.w3.org/2000/svg', 'svg')
